@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g transform="translate(-78,-134)">
+
+	
+
+		<radialGradient id="SVGID_1_" cx="132.6915" cy="155.4166" r="13.2385" gradientTransform="matrix(1.0127 0 0 0.9727 -1.9352 5.231)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#D38986"/>
+
+		<stop offset="0.5149" style="stop-color:#D28884"/>
+
+		<stop offset="0.7003" style="stop-color:#CE827D"/>
+
+		<stop offset="0.8325" style="stop-color:#C77972"/>
+
+		<stop offset="0.9387" style="stop-color:#BD6D61"/>
+
+		<stop offset="1" style="stop-color:#B56253"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_1_);" d="M128.59,152.72c0.86,0.06,1.77,0.34,2.52,1.08c0.37,0.36,0.86,0.62,1.39,0.58   c0.28-0.02,0.6-0.11,0.96-0.31c0,0,2.47-3.08,6.55,0.17c0,0,6.44,5.32,8.82,5.87c0,0-15.31-3.45-32.75-0.25c0,0,5.81-3.73,8.9-6.03   C126,153.06,127.28,152.62,128.59,152.72z"/>
+
+	
+
+		<radialGradient id="SVGID_2_" cx="133.0697" cy="159.5018" r="11.5529" gradientTransform="matrix(0.9708 0 0 1.1906 2.9619 -29.1313)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#D38986"/>
+
+		<stop offset="0.5149" style="stop-color:#D28884"/>
+
+		<stop offset="0.7003" style="stop-color:#CE827D"/>
+
+		<stop offset="0.8325" style="stop-color:#C77972"/>
+
+		<stop offset="0.9387" style="stop-color:#BD6C61"/>
+
+		<stop offset="1" style="stop-color:#B56153"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_2_);" d="M116.45,159.68c0,0,12.97,8.51,31.4,0.31C147.85,159.98,135.64,155.73,116.45,159.68z"/>
+
+	<g>
+
+		<path d="M111.78,160.95c3.24-1.1,6.6-1.83,9.98-2.39c3.38-0.56,6.81-0.83,10.25-0.91c3.43-0.08,6.88,0.16,10.27,0.67    c3.4,0.49,6.73,1.42,9.93,2.63c-1.68-0.34-3.3-0.88-4.99-1.1c-0.84-0.15-1.67-0.33-2.51-0.45l-2.53-0.31    c-3.38-0.32-6.76-0.54-10.16-0.44c-3.39,0.05-6.78,0.3-10.16,0.67c-1.69,0.19-3.38,0.42-5.05,0.7    C115.13,160.27,113.46,160.6,111.78,160.95z"/>
+
+	</g>
+
+	<g style="opacity:0.3;">
+
+		<path style="fill:#FFFFFF;" d="M128.48,160.5c0,0,2.48,1.51,4.67,0.9c0,0,0.79,0.56,0.02,1.3c0,0-3.11,0.38-4.85-0.91    C128.32,161.79,127.53,160.99,128.48,160.5z"/>
+
+		<ellipse style="fill:#FFFFFF;" cx="134.71" cy="162.11" rx="0.77" ry="0.83"/>
+
+	</g>
+
+</g>
+
+</svg>

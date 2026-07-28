@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 128.7 47" style="enable-background:new 0 0 128.7 47;" xml:space="preserve">
+
+<g transform="translate(6, 2)">
+
+	<path style="fill:#C3BDB6;" d="M11.9,15.8H3.6c-2,0-3.6,1.6-3.6,3.6l0,4.1h10.3c0,0,0.2-2.1,0.4-3.6C10.8,19,11.5,16.5,11.9,15.8z"/>
+
+	<circle style="fill:none;stroke:#D1D0CE;stroke-width:2;stroke-miterlimit:10;" cx="32" cy="24.2" r="21.8"/>
+
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="16.5009" y1="8.744" x2="46.65" y2="38.8931">
+
+		<stop offset="0" style="stop-color:#D2E3E6"/>
+
+		<stop offset="0.4097" style="stop-color:#C2D5D8"/>
+
+		<stop offset="1" style="stop-color:#B0C4C7"/>
+
+	</linearGradient>
+
+	<circle style="fill:url(#SVGID_1_);stroke:#D1D0CE;stroke-width:2;stroke-miterlimit:10;" cx="32" cy="24.2" r="21.8"/>
+
+	<path style="fill:#C3BDB6;" d="M116.7,15.8h8.7c1.8,0,3.3,1.5,3.3,3.3v4.4h-10.3c0,0-0.2-2.1-0.4-3.6    C117.8,19,117.2,16.5,116.7,15.8z"/>
+
+	<circle style="fill:none;stroke:#D1D0CE;stroke-width:2;stroke-miterlimit:10;" cx="96.7" cy="24.2" r="21.8"/>
+
+	
+
+		<linearGradient id="SVGID_00000065044943728645009780000018124129992222863521_" gradientUnits="userSpaceOnUse" x1="-7.2439" y1="8.744" x2="22.9052" y2="38.8931" gradientTransform="matrix(-1 0 0 1 104.9291 0)">
+
+		<stop offset="0" style="stop-color:#D2E3E6"/>
+
+		<stop offset="0.4097" style="stop-color:#C2D5D8"/>
+
+		<stop offset="1" style="stop-color:#B0C4C7"/>
+
+	</linearGradient>
+
+	
+
+		<circle style="fill:url(#SVGID_00000065044943728645009780000018124129992222863521_);stroke:#D1D0CE;stroke-width:2;stroke-miterlimit:10;" cx="96.7" cy="24.2" r="21.8"/>
+
+	<path style="fill:none;stroke:#20211D;stroke-width:2;stroke-linecap:round;stroke-miterlimit:10;" d="M117.4,15.8    c0,0-3.1-12-17.9-13.8c-11-1.1-35.2-1-35.2-1S40.1,0.9,29.1,2C14.3,3.9,11.2,15.8,11.2,15.8"/>
+
+	<path style="fill:none;stroke:#D1D0CE;stroke-miterlimit:10;" d="M75.2,20.8c0,0-1.7-5.5-2.9-8.5c-0.4-1-1.4-1.7-2.4-1.7h-5.5h-5.5    c-1.1,0-2,0.7-2.4,1.7c-1.2,3-2.9,8.5-2.9,8.5"/>
+
+</g>
+
+</svg>

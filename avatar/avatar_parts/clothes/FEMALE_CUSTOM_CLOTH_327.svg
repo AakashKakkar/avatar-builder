@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g transform="translate(-0,-170)">
+
+	<path style="opacity:0.14;fill:#231F20;" d="M154.35,279.82c0.45,0,23.7-23.3,32.58-28.85c0,0,5.87-67.94,8.43-69.23l-112.48,41.2   c0,0,15.51,46.5,32.07,56.7L154.35,279.82z"/>
+
+	<path style="opacity:0.14;" d="M182.63,279.89l42.96-38.52c0.29-0.26-0.79-2.34-1.13-2.54l-0.13-1.67   c-19.31-11.55-48.39-3.36-55.44,15.49l-10.18,27.23L182.63,279.89z"/>
+
+	<polygon style="fill:#FB022A;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;" points="181.16,279.89 264,201.33    181.78,206.87 155.98,279.88  "/>
+
+	
+
+		<radialGradient id="SVGID_1_" cx="202.8393" cy="241.6302" r="62.252" fx="142.0232" fy="237.5816" gradientTransform="matrix(0.6732 -0.7395 0.4187 0.3812 -34.878 299.5251)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0.1382" style="stop-color:#000000;stop-opacity:0.3"/>
+
+		<stop offset="0.197" style="stop-color:#080808;stop-opacity:0.2829"/>
+
+		<stop offset="0.2884" style="stop-color:#1E1E1E;stop-opacity:0.2563"/>
+
+		<stop offset="0.4008" style="stop-color:#424242;stop-opacity:0.2235"/>
+
+		<stop offset="0.53" style="stop-color:#747474;stop-opacity:0.1859"/>
+
+		<stop offset="0.6734" style="stop-color:#B3B3B3;stop-opacity:0.1441"/>
+
+		<stop offset="0.8249" style="stop-color:#FFFFFF;stop-opacity:0.1"/>
+
+	</radialGradient>
+
+	<polygon style="fill:url(#SVGID_1_);stroke:#000000;stroke-width:0.5;stroke-miterlimit:10;" points="181.16,279.89 264,201.33    181.78,206.87 155.98,279.88  "/>
+
+	<path style="opacity:0.2;" d="M159.01,280c0.45,0,23.39-23.8,32.16-29.47c0,0,1.99-24.16,4.19-44.32   c0.12-1.14-29.04,3.46-30.62,3.78c-9.95,2.02-9.51,4.74-32.35,9.28c-32.75,6.51-14.31,59.25-12.26,60.55L159.01,280z"/>
+
+	<path style="fill:#D40233;stroke:#000000;stroke-width:0.5;stroke-miterlimit:10;" d="M155.98,279.89c0.45,0,23.7-23.8,32.58-29.47   c0,0,5.87-69.4,8.43-70.72L84.51,221.79c0,0,15.51,47.5,32.07,57.92L155.98,279.89z"/>
+
+	
+
+		<radialGradient id="SVGID_00000065757142079689792080000015172331936750992014_" cx="134.7915" cy="248.6921" r="85.9939" fx="134.2418" fy="248.6719" gradientTransform="matrix(0.7217 -0.6922 0.6251 0.6518 -117.9506 179.8999)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#0B0B0B;stop-opacity:0.2"/>
+
+		<stop offset="0.5089" style="stop-color:#000000;stop-opacity:0.1"/>
+
+		<stop offset="0.8133" style="stop-color:#CFCFCF;stop-opacity:0.1236"/>
+
+		<stop offset="0.9735" style="stop-color:#FFFFFF;stop-opacity:0.1"/>
+
+	</radialGradient>
+
+	
+
+		<path style="fill:url(#SVGID_00000065757142079689792080000015172331936750992014_);stroke:#000000;stroke-width:0.5;stroke-miterlimit:10;" d="   M155.98,279.89c0.45,0,23.7-23.8,32.58-29.47c0,0,5.87-69.4,8.43-70.72L84.51,221.79c0,0,15.51,47.5,32.07,57.92L155.98,279.89z"/>
+
+	<path style="opacity:0.2;" d="M70.85,279.89c0,0-16.91-13.66-22.36-28.37l65.08-25.93c0,0,6.32,35.31,6.62,54.02L70.85,279.89z"/>
+
+	<path style="opacity:0.15;fill:#231F20;" d="M67.24,279.82c0,0-16.83-12.59-22.25-26.14l64.75-23.89c0,0,6.29,32.54,6.59,49.78   L67.24,279.82z"/>
+
+	<path style="fill:#BB022B;stroke:#000000;stroke-width:0.5;stroke-miterlimit:10;" d="M68.81,279.89c0,0-16.83-13.49-22.25-28   l64.75-25.6c0,0,6.29,34.86,6.59,53.33L68.81,279.89z"/>
+
+	
+
+		<radialGradient id="SVGID_00000127035258954257958940000004998588305827027596_" cx="88.1441" cy="257.306" r="37.4474" fx="58.9233" fy="260.0228" gradientTransform="matrix(0.6976 -0.7165 0.818 0.7965 -183.8317 115.5129)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0.1397" style="stop-color:#000000;stop-opacity:0.2"/>
+
+		<stop offset="0.4807" style="stop-color:#757575;stop-opacity:0.1532"/>
+
+		<stop offset="0.8683" style="stop-color:#FFFFFF;stop-opacity:0.1"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_00000127035258954257958940000004998588305827027596_);" d="M68.81,279.89c0,0-16.83-13.49-22.25-28   l64.75-25.6c0,0,6.29,34.86,6.59,53.33L68.81,279.89z"/>
+
+</g>
+
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 88.91 14.66" style="enable-background:new 0 0 88.91 14.66;" xml:space="preserve">
+
+<g transform="translate(11.55545,10.0)">
+
+	<g>
+
+		<path style="fill:#070707;" d="M0,7.39c0,0,25.93-16.63,33.82,0c0,0-14.09,16.35-25.65,0C8.17,7.39,2.54,8.8,0,7.39z"/>
+
+		<path style="fill:#FDFEFF;" d="M10.04,5.85c0,0,17.18-8.59,22.83,2.13C32.87,7.98,20.74,20.87,10.04,5.85z"/>
+
+		<circle style="fill:#030303;" cx="26" cy="7.33" r="4.72"/>
+
+		<circle style="fill:#CF2027;" cx="26" cy="7.33" r="4.22"/>
+
+		<circle style="fill:#070707;" cx="26.95" cy="7.33" r="1.92"/>
+
+		<circle style="fill:#FAFCFE;" cx="25.04" cy="5.41" r="0.97"/>
+
+	</g>
+
+	<g>
+
+		<path style="fill:#070707;" d="M88.91,7.39c0,0-25.93-16.63-33.82,0c0,0,14.09,16.35,25.65,0C80.73,7.39,86.37,8.8,88.91,7.39z"/>
+
+		<path style="fill:#FDFEFF;" d="M78.86,5.85c0,0-17.18-8.59-22.83,2.13C56.03,7.98,68.17,20.87,78.86,5.85z"/>
+
+		<circle style="fill:#030303;" cx="71.05" cy="7.33" r="4.72"/>
+
+		<circle style="fill:#CF2027;" cx="71.05" cy="7.33" r="4.22"/>
+
+		<circle style="fill:#070707;" cx="72" cy="7.33" r="1.92"/>
+
+		<circle style="fill:#FAFCFE;" cx="70.08" cy="5.41" r="0.97"/>
+
+	</g>
+
+</g>
+
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 26.2 19.5" style="enable-background:new 0 0 26.2 19.5;" xml:space="preserve">
+
+<style type="text/css">
+
+	.st0_FEMALE_CUSTOM_MOUTH_15{fill:#991B1E;}
+
+	.st1_FEMALE_CUSTOM_MOUTH_15{fill:#E9E9E9;stroke:#030303;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st2_FEMALE_CUSTOM_MOUTH_15{fill:#020202;}
+
+</style>
+<g transform="translate(40.815,12.0)">
+<g>
+
+	<ellipse class="st0_FEMALE_CUSTOM_MOUTH_15" cx="13.1" cy="9.8" rx="13.1" ry="9.8"/>
+
+</g>
+
+<g>
+
+	<path class="st1_FEMALE_CUSTOM_MOUTH_15" d="M7.8,0.7c0,0-1.6,5.2,0,7.7c0,0,2.8,1.4,5,0c0,0,0.6-3.9,0-8.1L7.8,0.7z"/>
+
+	<path class="st1_FEMALE_CUSTOM_MOUTH_15" d="M18.4,0.7c0,0,1.6,5.2,0,7.7c0,0-2.8,1.4-5,0c0,0-0.5-3.9,0-8.1L18.4,0.7z"/>
+
+</g>
+
+<g >
+
+	<path class="st2_FEMALE_CUSTOM_MOUTH_15" d="M13.1,20C5.6,20-0.5,15.4-0.5,9.8c0-5.7,6.1-10.3,13.6-10.3S26.7,4.1,26.7,9.8C26.7,15.4,20.6,20,13.1,20z     M13.1,0.5C6.1,0.5,0.5,4.6,0.5,9.8c0,5.1,5.6,9.3,12.6,9.3s12.6-4.2,12.6-9.3C25.7,4.6,20,0.5,13.1,0.5z"/>
+
+</g>
+</g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g id="parent" transform="translate(-78,-134)"><g id="BASE">
+
+</g>
+
+<g id="REF">
+
+</g>
+
+<g id="DESIGN">
+
+	<path style="fill:#6D1808;" d="M149.8,150.76c0,0,1.17-0.29,1.53-0.59c0.36-0.3,1.19-0.3,1.19-0.3s-1.03,0.91-2.72,1.39l-0.43,0.37   l-1.04,1.11l-1.9,2.63l-2.01,1.62l-1.54-0.16l0.59-2.9l0.78-1.78l2.35-0.6l1.83-0.38l0.85-0.24L149.8,150.76z"/>
+
+	<path style="fill:#6D1808;" d="M113.59,154.26c0,0-1.25-0.22-2.07-0.57c-0.21,0.19,0.28,0.62,1.67,1.04   c1.12,0.08,2.32,0.38,2.32,0.38l1.27,1.14l1.12,0.8l1.95,1.52l1,0.82l1.75-0.56l-0.73-1.97l-1.59-1.77l-1.63-0.56l-2.38-0.13   L113.59,154.26z"/>
+
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="118.425" y1="157.9053" x2="144.9924" y2="157.9053">
+
+		<stop offset="0" style="stop-color:#E6DADC"/>
+
+		<stop offset="0.0271" style="stop-color:#E9DDDF"/>
+
+		<stop offset="0.1937" style="stop-color:#F9EDEF"/>
+
+		<stop offset="0.323" style="stop-color:#FFF2F4"/>
+
+		<stop offset="0.6271" style="stop-color:#FCEFF1"/>
+
+		<stop offset="0.8389" style="stop-color:#F3E7E9"/>
+
+		<stop offset="1" style="stop-color:#E6DADC"/>
+
+	</linearGradient>
+
+	<path style="fill:url(#SVGID_1_);" d="M144.24,155.09l-0.07,0.13c0.32,0.58,0.51,1.6,0.51,1.6l-1.09,2.33l-6.97,3.62   c0,0-8.06,0.83-9.79,0.58c-1.73-0.26-5.7-3.27-5.7-3.27c-0.18-0.36-0.42-1.15-0.59-1.79c-0.14-0.5-0.24-0.9-0.24-0.9   c-0.25-0.19-0.54-0.53-0.81-0.88c-0.57-0.74-1.06-1.6-1.06-1.6l1.99-0.2l6.08,0.45c0,0,6.53-0.96,8.51-0.96   c1.99,0,9.98-1.79,9.98-1.79c-0.03,0.53-0.13,1.04-0.27,1.47C144.56,154.44,144.35,154.88,144.24,155.09z"/>
+
+	<path style="opacity:0.33;fill:#FFFFFF;" d="M144.73,153.88c-0.16,0.56-0.37,1-0.49,1.21l-0.07,0.13c0,0-1.99,1.23-4.93,2.22   c1.34,0.53,2.88,1.68,2.88,1.68l-4.48,2.5l-7.61,1.21l-3.01-0.32c0,0,1.6-2.11,1.99-3.07c0,0-4.51-0.26-8.46-1.15   c-0.14-0.5-0.24-0.9-0.24-0.9c-0.25-0.19-0.54-0.53-0.81-0.88c2.25,0.38,8.84,1.37,13.8,0.69   C138.58,156.48,143.53,154.4,144.73,153.88z"/>
+
+	
+
+		<radialGradient id="SVGID_00000026165183322408709200000005879951435314854584_" cx="132.6595" cy="158.6922" r="19.9628" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#FFBEC2"/>
+
+		<stop offset="0.2137" style="stop-color:#FEB6B9"/>
+
+		<stop offset="0.5579" style="stop-color:#FDA0A2"/>
+
+		<stop offset="0.9877" style="stop-color:#FA7C7B"/>
+
+		<stop offset="1" style="stop-color:#FA7B7A"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_00000026165183322408709200000005879951435314854584_);" d="M115.52,155.11c0,0,2.15,1.2,4.15,2.7   c2.1,1.65,3.45,3.6,8.16,4.2c5.55,0.4,9.21-0.75,11.46-1.9s6.76-5,7.36-6c1-1.25,2.45-2.55,3.15-2.85c0,0-1.55,1.8-2.15,3.15   c-0.45,1.5-4,6.66-7.51,9.21s-9.46,2.5-10.21,2.5s-3.75-0.7-5.05-1.55c-2.55-1.65-5.25-4.6-6.46-5.88S117.27,157.17,115.52,155.11z   "/>
+
+	
+
+		<radialGradient id="SVGID_00000005961785162604959710000012827069395683990690_" cx="131.6962" cy="153.3151" r="19.8433" gradientTransform="matrix(0.9836 -0.1805 0.114 0.6209 -15.3089 81.889)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#FFBEC2"/>
+
+		<stop offset="0.209" style="stop-color:#FEB7BA"/>
+
+		<stop offset="0.5298" style="stop-color:#FDA3A5"/>
+
+		<stop offset="0.9204" style="stop-color:#FB8282"/>
+
+		<stop offset="1" style="stop-color:#FA7B7A"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_00000005961785162604959710000012827069395683990690_);" d="M113.59,154.26c0,0,5.16-0.25,7.43-0.39   c1.49-0.09,3.07-0.42,6.13-0.56c2.47-0.12,3.19,0.56,4.02,0.56c0.44,0,3.85-1.06,6.66-1.37c0,0,6.07-0.54,11.97-1.75   c-0.88,0.6-5.77,2.73-10.93,4.12c-2.35,0.63-4.77,0.95-7.2,0.98C125.33,155.95,117.18,155.31,113.59,154.26z"/>
+
+	<path style="opacity:0.28;fill:none;stroke:#FFFFFF;stroke-width:0.75;stroke-linecap:round;stroke-miterlimit:10;" d="M134,162.83   c0,0,3.23,0,6.22-2.18"/>
+
+	<circle style="opacity:0.28;fill:#FFFFFF;" cx="141.5" cy="159.85" r="0.44"/>
+
+</g>
+
+</g></svg>

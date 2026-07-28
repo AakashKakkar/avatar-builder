@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g id="parent" transform="translate(-78,-134)"><g id="BASE">
+
+</g>
+
+<g id="REF">
+
+</g>
+
+<g id="DESIGN">
+
+	<radialGradient id="SVGID_1_" cx="132.0001" cy="160.2488" r="13.5283" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#D97D76"/>
+
+		<stop offset="0.3157" style="stop-color:#D57871"/>
+
+		<stop offset="0.6882" style="stop-color:#CB6A64"/>
+
+		<stop offset="1" style="stop-color:#BE5854"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_1_);stroke:#C96B6C;stroke-width:0.25;stroke-miterlimit:10;" d="M144.88,155.7   c0,0-2.96,2.37-4.3,4.56c-0.93,1.51-3.71,4.55-8.58,4.55c-4.87,0-7.65-3.04-8.58-4.55c-1.34-2.19-4.3-4.56-4.3-4.56   c1.48,0.41,3.84,1.21,7.03,1.47c0.71,0.01,1.33,0.05,1.9,0.11c1.57,0.16,2.69,0.41,3.95,0.41c1.26,0,2.38-0.25,3.95-0.41   c0.57-0.06,1.2-0.1,1.9-0.11C141.04,156.91,143.4,156.11,144.88,155.7z"/>
+
+	
+
+		<radialGradient id="SVGID_00000146480452646177490240000006233293543325088660_" cx="132.0001" cy="154.6392" r="14.8954" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#D97D76"/>
+
+		<stop offset="0.3737" style="stop-color:#D77A73"/>
+
+		<stop offset="0.6549" style="stop-color:#D0706A"/>
+
+		<stop offset="0.9053" style="stop-color:#C4605C"/>
+
+		<stop offset="1" style="stop-color:#BE5854"/>
+
+	</radialGradient>
+
+	
+
+		<path style="fill:url(#SVGID_00000146480452646177490240000006233293543325088660_);stroke:#C96B6C;stroke-width:0.25;stroke-miterlimit:10;" d="   M144.88,155.7c-1.48,0.41-3.84,1.21-7.03,1.47c-0.71,0.01-1.33,0.05-1.9,0.11c-1.57,0.16-2.69,0.41-3.95,0.41   c-1.26,0-2.38-0.25-3.95-0.41c-0.57-0.06-1.2-0.1-1.9-0.11c-3.18-0.25-5.54-1.06-7.03-1.47c0,0,3.42-1.38,5.47-2.49   c3.24-1.75,5-1.81,5.98-1.34c0.17,0.08,0.73,0.38,1.46,0.34c0.62-0.04,1.06-0.31,1.2-0.38c1.26-0.69,3.77,0.34,6.18,1.39   C141.61,154.17,143.46,155.03,144.88,155.7z"/>
+
+	<g style="opacity:0.3;">
+
+		<path d="M117.18,155.08c2.4,0.73,4.83,1.46,7.31,1.82c2.5,0.2,5.03,0.47,7.51,0.66c3.72-0.38,7.56-0.4,11.19-1.44    c1.22-0.31,2.43-0.67,3.63-1.04c-2.38,0.83-4.79,1.6-7.29,1.99c-2.52,0.24-5,0.53-7.53,0.74c-2.53-0.21-5.01-0.51-7.53-0.74    C121.97,156.68,119.56,155.9,117.18,155.08L117.18,155.08z"/>
+
+	</g>
+
+	<path style="fill:#A80B0E;" d="M136.02,157.29c-1.78,1.77-4.02,1.58-4.02,1.58s-2.24,0.19-4.02-1.58c0.02,0,0.04,0.01,0.07,0   c1.19-0.37,2.97-0.63,3.95-0.55C132.91,156.61,134.09,156.85,136.02,157.29"/>
+
+	<path style="opacity:0.24;fill:none;stroke:#FFFFFF;stroke-width:0.5;stroke-linecap:round;stroke-miterlimit:10;" d="   M132.76,160.48c0,0,2.57,0,4.52-1.86"/>
+
+	<circle style="opacity:0.24;fill:#FFFFFF;" cx="137.91" cy="158.07" r="0.28"/>
+
+</g>
+
+</g></svg>

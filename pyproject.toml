@@ -1,0 +1,19 @@
+[project]
+name = "standalone-avatar-builder"
+version = "0.1.0"
+description = "An extensible SVG avatar builder with a browser UI and rendering API"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Avatar Builder contributors" }]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Graphics",
+]
+
+[project.urls]
+Homepage = "https://github.com/aakashkakkar/avatar-builder"
+Issues = "https://github.com/aakashkakkar/avatar-builder/issues"

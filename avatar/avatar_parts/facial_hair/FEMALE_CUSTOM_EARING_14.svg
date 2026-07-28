@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 126.28 24.38" style="enable-background:new 0 0 126.28 24.38;" xml:space="preserve">
+
+<g transform="translate(19.87545,56.846540000000005)">
+
+	<g>
+
+		
+
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="6.2609" y1="77.7677" x2="6.6773" y2="77.7677" gradientTransform="matrix(1 0 0 -1 0 88.3833)">
+
+			<stop offset="5.618000e-03" style="stop-color:#401617"/>
+
+			<stop offset="0.0843" style="stop-color:#6B4C2D"/>
+
+			<stop offset="0.382" style="stop-color:#A58A55"/>
+
+			<stop offset="0.5618" style="stop-color:#E5D4B5"/>
+
+			<stop offset="0.7973" style="stop-color:#987A59"/>
+
+			<stop offset="0.8034" style="stop-color:#967857"/>
+
+			<stop offset="0.9551" style="stop-color:#814F2F"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_1_);" d="M6.68,0.84c0,0-0.53,0.37-0.37,5.32c0.11,3.48-0.33,12.02,0.28,14.23"/>
+
+		<circle style="fill:#122E9A;" cx="6.47" cy="2.61" r="2.61"/>
+
+		<path style="fill:#122E9A;" d="M12.01,14.18c1.22,1.21,1.23,3.19,0.01,4.41l-1.14,1.15l-4.4,4.42l-4.42-4.4l-1.15-1.14     c-1.22-1.21-1.23-3.19-0.01-4.41l0,0c1.21-1.22,3.19-1.23,4.41-0.01l1.15,1.14l1.14-1.15C8.82,12.97,10.79,12.96,12.01,14.18     L12.01,14.18z"/>
+
+	</g>
+
+	<g>
+
+		
+
+			<linearGradient id="SVGID_00000051349213270624867380000001180251982495732916_" gradientUnits="userSpaceOnUse" x1="119.6114" y1="77.54" x2="120.0278" y2="77.54" gradientTransform="matrix(1 0 0 -1 0 88.3833)">
+
+			<stop offset="5.618000e-03" style="stop-color:#401617"/>
+
+			<stop offset="0.0843" style="stop-color:#6B4C2D"/>
+
+			<stop offset="0.382" style="stop-color:#A58A55"/>
+
+			<stop offset="0.5618" style="stop-color:#E5D4B5"/>
+
+			<stop offset="0.7973" style="stop-color:#987A59"/>
+
+			<stop offset="0.8034" style="stop-color:#967857"/>
+
+			<stop offset="0.9551" style="stop-color:#814F2F"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_00000051349213270624867380000001180251982495732916_);" d="M120.03,1.07c0,0-0.53,0.37-0.37,5.32     c0.11,3.48-0.33,12.02,0.28,14.23"/>
+
+		<circle style="fill:#122E9A;" cx="119.82" cy="2.84" r="2.61"/>
+
+		<path style="fill:#122E9A;" d="M125.36,14.41c1.22,1.21,1.23,3.19,0.01,4.41l-1.14,1.15l-4.4,4.42l-4.42-4.4l-1.15-1.14     c-1.22-1.21-1.23-3.19-0.01-4.41l0,0c1.21-1.22,3.19-1.23,4.41-0.01l1.15,1.14l1.14-1.15C122.17,13.2,124.14,13.19,125.36,14.41     L125.36,14.41z"/>
+
+	</g>
+
+</g>
+
+</svg>

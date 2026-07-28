@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg width="264px" height="280px" viewBox="0 0 264 280" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title id="Title">Avataaar/Default</title>
+    <desc>Created with python_avatars</desc>
+	<defs>
+		<path id="path-1" style="fill-rule:evenodd;clip-rule:evenodd;fill:#D0C6AC;stroke:#000000;stroke-width:0.25;" d="M0,244.02
+			c0,0-0.04-8.84,0.15-13.73s1.77-13.14,3.32-17.46c1.55-4.32,5.16-14.35,12.9-23.56c7.49-9.02,17.06-16.12,25.73-19.78
+			c8.67-3.66,13.51-4.95,22.27-6.07c7.29-0.97,11.63-0.4,11.63-0.4v-20.11c0,0-16.3-14.33-21.28-20.07
+			c-0.67-0.85-1.21-1.78-1.21-1.78s-6.65-14.94-9.22-21.15c0,0-3.07-0.37-6.05-2.72c-2.44-1.91-3.48-4.09-4.08-7.21
+			C34,88.02,34,78.76,34,78.76s-0.48-6.75,0.87-9.23s2.27-4.28,4.83-5.72c2.56-1.44,4.3-1.59,4.3-1.59s-1.82-16,5.26-29.91
+			s13.1-19.32,24.96-26.01S100,0.02,100,0.02s12.96-0.78,26.62,6.76S145.8,23.74,145.97,24c0.17,0.25,8.28,12.05,9.55,23.89
+			c1.2,6.88,0.49,14.34,0.49,14.34s5.56,1.2,8.03,5.36c2.03,3.42,2.02,6.94,2.02,6.94L165.84,90c0,0-0.66,8.26-10.14,9.92
+			c0,0-8.22,19.65-9.22,21.15c0,0-0.33,0.45-0.6,0.95c-0.56,1.03-11.69,12.46-21.88,20.9v20.11c0,0,19.89-1.23,36.51,7.67
+			s25.69,19.27,34.2,37.37c6.39,12.88,5.29,35.96,5.29,35.96H0z"/>
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:none;stroke:#000000;stroke-width:0.25;" d="M76,142.92
+			c0,0,5.22,4.62,7.08,5.89s4.65,3.59,9.99,4.53c1.53,0.09,6.93,0,6.93,0s5.96,0.03,6.93,0c0.97-0.03,6.13-1.21,10.88-5.19
+			c4.72-3.95,6.19-5.23,6.19-5.23"/>
+	</defs>
+	<g id="Avataaar/Default" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+		<g id="Body" transform="translate(32.000000, 36.000000)">
+			<mask id="mask-2" fill="white">
+				<use xlink:href="#path-1"></use>
+			</mask>
+			<use fill="#D0C6AC" xlink:href="#path-1"></use>
+			<g id="Skin-Color" mask="url(#mask-2)" fill="">
+				<g transform="translate(-32.000000, 0.000000)" id="Color">
+					<rect x="0" y="0" width="264" height="244"></rect>
+				</g>
+			</g>
+			<path style="fill-rule:evenodd;clip-rule:evenodd;fill:none;stroke:#000000;stroke-width:0.25;" d="M76,142.92
+			c0,0,5.22,4.62,7.08,5.89s4.65,3.59,9.99,4.53c1.53,0.09,6.93,0,6.93,0s5.96,0.03,6.93,0c0.97-0.03,6.13-1.21,10.88-5.19
+			c4.72-3.95,6.19-5.23,6.19-5.23"/>
+		</g>
+		<g id="Clothing" transform="translate(0.000000, 170.000000)">
+			<!-- Clothing goes here -->
+		</g>
+		<g id="Face" transform="translate(76.000000, 82.000000)" fill="#000000">
+			<g id="Mouth" transform="translate(2.000000, 52.000000)">
+				<!-- Mouth goes here -->
+			</g>
+			<g id="Nose" transform="translate(28.000000, 40.000000)">
+				<!-- Nose goes here -->
+			</g>
+			<g id="Eyes" transform="translate(0.000000, 8.000000)">
+				<!-- Eyes go here -->
+			</g>
+			<g id="Eyebrow">
+				<!-- Eyebrows go here -->
+			</g>
+		</g>
+		<g id="Top">
+			<!-- Top goes here -->
+		</g>
+		<g id="Necklace">
+					<!-- Eyebrows go here -->
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 108.47 24.52" style="enable-background:new 0 0 108.47 24.52;" xml:space="preserve">
+
+<g transform="translate(28.775451000000004,64.0)">
+
+	
+
+		<radialGradient id="SVGID_1_" cx="85.7214" cy="87.9486" r="8.374" gradientTransform="matrix(1.0959 -0.2014 0.2137 0.9496 -27.6931 -55.819)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#ED9A9A"/>
+
+		<stop offset="0.3003" style="stop-color:#EE9E9B;stop-opacity:0.695"/>
+
+		<stop offset="0.5696" style="stop-color:#F2A89E;stop-opacity:0.4214"/>
+
+		<stop offset="0.8262" style="stop-color:#F9BBA2;stop-opacity:0.1609"/>
+
+		<stop offset="0.9846" style="stop-color:#FFCAA6;stop-opacity:0"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_1_);" d="M94.02,8.15c1.13,4.46-1.97,9.09-6.93,10.35c-4.96,1.26-9.9-1.33-11.03-5.79    c-1.13-4.46,1.97-9.09,6.93-10.35C87.95,1.1,92.89,3.69,94.02,8.15z"/>
+
+	
+
+		<radialGradient id="SVGID_00000027567949578406655830000013647804697695197094_" cx="-127.6824" cy="106.7883" r="8.374" gradientTransform="matrix(-1.0959 -0.2014 -0.2137 0.9496 -93.6855 -116.6942)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#ED9A9A"/>
+
+		<stop offset="0.3003" style="stop-color:#EE9E9B;stop-opacity:0.695"/>
+
+		<stop offset="0.5696" style="stop-color:#F2A89E;stop-opacity:0.4214"/>
+
+		<stop offset="0.8262" style="stop-color:#F9BBA2;stop-opacity:0.1609"/>
+
+		<stop offset="0.9846" style="stop-color:#FFCAA6;stop-opacity:0"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_00000027567949578406655830000013647804697695197094_);" d="M14.44,8.15    c-1.13,4.46,1.97,9.09,6.93,10.35c4.96,1.26,9.9-1.33,11.03-5.79c1.13-4.46-1.97-9.09-6.93-10.35S15.58,3.69,14.44,8.15z"/>
+
+	<g>
+
+		<line style="fill:none;stroke:#ED8785;stroke-miterlimit:10;" x1="21.98" y1="5.63" x2="0.12" y2="0.49"/>
+
+		<line style="fill:none;stroke:#ED8785;stroke-miterlimit:10;" x1="17.26" y1="9.91" x2="0.12" y2="14.2"/>
+
+		<line style="fill:none;stroke:#ED8785;stroke-miterlimit:10;" x1="21.98" y1="17.2" x2="5.26" y2="24.06"/>
+
+	</g>
+
+	<g>
+
+		<line style="fill:none;stroke:#ED8785;stroke-miterlimit:10;" x1="86.5" y1="5.63" x2="108.35" y2="0.49"/>
+
+		<line style="fill:none;stroke:#ED8785;stroke-miterlimit:10;" x1="91.21" y1="9.91" x2="108.35" y2="14.2"/>
+
+		<line style="fill:none;stroke:#ED8785;stroke-miterlimit:10;" x1="86.5" y1="17.2" x2="103.21" y2="24.06"/>
+
+	</g>
+
+</g>
+
+</svg>

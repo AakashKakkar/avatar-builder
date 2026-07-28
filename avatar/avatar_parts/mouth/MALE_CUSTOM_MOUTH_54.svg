@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 37.11 8.17" style="enable-background:new 0 0 37.11 8.17;" xml:space="preserve">
+<g transform="translate(37.95545,16.0)">
+	<g>
+		<path style="fill:#231F20;" d="M1.39,0.71C1.5,2.05,1.01,3.45,0,4.35C0.41,3.11,0.83,1.91,1.39,0.71L1.39,0.71z"/>
+	</g>
+	<g>
+		<g>
+			<path style="fill:#231F20;" d="M30.4,0.71c0.56,1.2,0.98,2.4,1.39,3.64C30.79,3.45,30.29,2.05,30.4,0.71L30.4,0.71z"/>
+		</g>
+		<radialGradient id="SVGID_1_" cx="33.034" cy="4.0828" r="4.2941" gradientUnits="userSpaceOnUse">
+			<stop offset="0" style="stop-color:#FFFBCC"/>
+			<stop offset="0.1146" style="stop-color:#FBF2BB"/>
+			<stop offset="0.3413" style="stop-color:#F0D98E"/>
+			<stop offset="0.3708" style="stop-color:#EED688"/>
+			<stop offset="0.6854" style="stop-color:#EBBB10"/>
+			<stop offset="1" style="stop-color:#C3922E"/>
+		</radialGradient>
+		<path style="fill:url(#SVGID_1_);" d="M37.04,3.37C36.71,1.46,35.03,0,33.02,0c-2.12,0-3.86,1.24-4.06,3.31    c0.34,0,0.69,0.01,1.05,0c0.2-1.48,1.47-2.26,3.01-2.26c1.46,0,2.69,1.04,2.97,2.4c0.05,0.2,0.07,0.41,0.07,0.63    c0,1.68-1.36,3.04-3.04,3.04c-0.62,0-1.2-0.19-1.68-0.51c-0.1-0.06-0.45-0.3-0.79-0.2c-0.54,0.16-0.49,0.47-0.49,0.47    c0.74,0.91,1.7,1.28,2.97,1.28c2.25,0,4.08-1.83,4.08-4.08C37.11,3.84,37.09,3.6,37.04,3.37z"/>
+		<path style="fill:none;stroke:#231F20;stroke-miterlimit:10;" d="M30.98,2.77c0,0-7.64,4.86-15.09,4.42    C8.69,7.54,0.81,2.77,0.81,2.77"/>
+	</g>
+</g>
+</svg>

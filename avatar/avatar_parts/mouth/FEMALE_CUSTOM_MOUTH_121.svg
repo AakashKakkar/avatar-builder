@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g transform="translate(-78,-134)">
+
+	<ellipse transform="matrix(0.7071 -0.7071 0.7071 0.7071 -63.046 150.6339)" cx="150.31" cy="151.42" rx="0.64" ry="1.04"/>
+
+	<ellipse transform="matrix(0.7071 -0.7071 0.7071 0.7071 -73.7707 124.7422)" cx="113.69" cy="151.42" rx="1.04" ry="0.64"/>
+
+	<g>
+
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="117.9427" y1="152.6119" x2="146.5602" y2="152.6119">
+
+			<stop offset="0" style="stop-color:#DB948C"/>
+
+			<stop offset="0.1423" style="stop-color:#D1847D"/>
+
+			<stop offset="0.4195" style="stop-color:#B75A54"/>
+
+			<stop offset="0.5041" style="stop-color:#AE4C47"/>
+
+			<stop offset="0.836" style="stop-color:#CE8079"/>
+
+			<stop offset="1" style="stop-color:#DB948C"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_1_);stroke:#D17369;stroke-width:0.25;stroke-miterlimit:10;" d="M117.94,152.4    c0,0,5.71-0.62,8.34-1.38c0,0,2.98-1.06,5.02,0.4c0,0,1.02,0.49,2.21,0c0,0,2.38-1.85,5.62-0.4c0,0,5.39,1.75,7.42,1.27    l-11.17,2.47l-14.81-0.85L117.94,152.4z"/>
+
+		<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="117.6125" y1="161.2368" x2="146.56" y2="161.2368">
+
+			<stop offset="0" style="stop-color:#DB948C"/>
+
+			<stop offset="0.1423" style="stop-color:#D1847D"/>
+
+			<stop offset="0.4195" style="stop-color:#B75A54"/>
+
+			<stop offset="0.5041" style="stop-color:#AE4C47"/>
+
+			<stop offset="0.836" style="stop-color:#CE8079"/>
+
+			<stop offset="1" style="stop-color:#DB948C"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_2_);stroke:#D17369;stroke-width:0.25;stroke-miterlimit:10;" d="M117.61,156.94    c0,0,3.92,8.71,14.64,8.54c0,0,8.2,1.21,14.31-8.54l-11.93,4.3l-11.23-1.28L117.61,156.94z"/>
+
+		<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="113.6918" y1="156.9415" x2="150.0748" y2="156.9415">
+
+			<stop offset="0.0128" style="stop-color:#CCCCCC"/>
+
+			<stop offset="0.1004" style="stop-color:#DEDEDE"/>
+
+			<stop offset="0.2266" style="stop-color:#F0F0F0"/>
+
+			<stop offset="0.3578" style="stop-color:#FBFBFB"/>
+
+			<stop offset="0.5006" style="stop-color:#FFFFFF"/>
+
+			<stop offset="0.7282" style="stop-color:#FDFDFD"/>
+
+			<stop offset="0.8302" style="stop-color:#F6F6F6"/>
+
+			<stop offset="0.907" style="stop-color:#E9E9E9"/>
+
+			<stop offset="0.9709" style="stop-color:#D7D7D7"/>
+
+			<stop offset="1" style="stop-color:#CCCCCC"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_3_);stroke:#000000;stroke-width:0.5;stroke-miterlimit:10;stroke-opacity:0.7;" d="M113.69,151.42    c0,0,17.62,5.26,36.38,0c0,0-3.05,7.71-9.58,9.48c-0.67,0.18-1.32,0.41-1.98,0.63c-1.55,0.51-4.76,1.24-9.53,0.79    c-4.97-0.48-9.54-2.88-12.62-6.8C115.45,154.36,114.54,153,113.69,151.42z"/>
+
+		<g style="opacity:0.2;">
+
+			<path style="fill:#FFFFFF;" d="M128.71,163.18c0,0,1.74,0.88,3.27,0.52c0,0,0.55,0.32,0.01,0.75c0,0-2.18,0.22-3.4-0.53     C128.6,163.93,128.05,163.46,128.71,163.18z"/>
+
+			<ellipse style="fill:#FFFFFF;" cx="133.07" cy="164.11" rx="0.54" ry="0.48"/>
+
+		</g>
+
+	</g>
+
+	<path style="opacity:0.1;fill:none;stroke:#000000;stroke-width:0.5;stroke-miterlimit:10;" d="M115.96,154.99   c0,0,14.89,6.53,32.13,0"/>
+
+</g>
+
+</svg>

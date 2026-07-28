@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+<g transform="translate(-78,-134)">
+	<g>
+		<path style="fill:#231F20;" d="M117.26,154.4c9.69,2.32,19.79,2.32,29.48,0c-1.16,0.48-2.35,0.86-3.55,1.22
+			C134.72,157.98,125.45,157.64,117.26,154.4L117.26,154.4z"/>
+	</g>
+	<g>
+		<path style="fill:#231F20;" d="M126.27,160.92c3.82,0.62,7.65,0.51,11.46,0C134.07,162.12,129.92,162.22,126.27,160.92
+			L126.27,160.92z"/>
+	</g>
+	<path style="opacity:0.53;fill:url(#SVGID_1_);enable-background:new    ;" d="M120.35,156.02c0,0,2.24,3.78,6.81,4.64
+	c4.73,0.41,4.7,0.21,4.7,0.21s-0.03,0.2,4.7-0.21c4.57-0.87,7.49-4.64,7.49-4.64s-4.33-2.99-12.05-1.86
+	C123.29,153.21,120.35,156.02,120.35,156.02z"/>
+</g>
+<radialGradient id="SVGID_1_" cx="130.9783" cy="156.5185" r="12.3514" gradientTransform="matrix(0.9999 -0.0113 3.326973e-03 0.2935 -0.5123 112.0693)" gradientUnits="userSpaceOnUse">
+	<stop  offset="0" style="stop-color:#E95389;stop-opacity:0.8"/>
+	<stop  offset="0.1991" style="stop-color:#E9568A;stop-opacity:0.6407"/>
+	<stop  offset="0.3645" style="stop-color:#EB618F;stop-opacity:0.5084"/>
+	<stop  offset="0.5179" style="stop-color:#EE7296;stop-opacity:0.3857"/>
+	<stop  offset="0.664" style="stop-color:#F18AA0;stop-opacity:0.2688"/>
+	<stop  offset="0.8051" style="stop-color:#F6AAAE;stop-opacity:0.1559"/>
+	<stop  offset="0.9404" style="stop-color:#FBD0BE;stop-opacity:0.0477"/>
+	<stop  offset="1" style="stop-color:#FEE3C6;stop-opacity:0"/>
+</radialGradient>
+</svg>

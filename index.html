@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An open, extensible SVG avatar builder with thousands of composable parts.">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>Avatar Builder — Compose, export, extend</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Avatar Builder home">
+      <span class="brand-mark">A</span>
+      <span>Avatar Builder</span>
+    </a>
+    <nav aria-label="Project links">
+      <a href="#api">API</a>
+      <a href="https://github.com/aakashkakkar/avatar-builder" rel="noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Open-source SVG toolkit</p>
+      <h1>Build a face.<br><em>Make it yours.</em></h1>
+      <p class="lede">Mix thousands of vector parts, export SVG or PNG, and extend the catalog with your own artwork.</p>
+      <div class="catalog-summary" aria-live="polite">
+        <span><strong id="part-count">—</strong> renderable parts</span>
+        <span>Zero client dependencies</span>
+        <span>JSON API included</span>
+      </div>
+    </section>
+
+    <section class="builder-shell" aria-label="Avatar builder">
+      <aside class="preview-card">
+        <div class="preview-heading">
+          <div>
+            <p class="section-kicker">Live output</p>
+            <h2>Your avatar</h2>
+          </div>
+          <span id="render-state" class="render-state">Starting…</span>
+        </div>
+
+        <div id="avatar-preview" class="avatar-preview is-loading" aria-live="polite">
+          <div class="preview-placeholder">Preparing the canvas</div>
+        </div>
+
+        <div class="export-row">
+          <button id="download-svg" class="button button-secondary" type="button" disabled>
+            SVG
+          </button>
+          <button id="download-png" class="button button-primary" type="button" disabled>
+            PNG
+          </button>
+        </div>
+        <p class="export-note">PNG exports at 1024px. SVG stays infinitely scalable.</p>
+      </aside>
+
+      <section class="controls-card">
+        <div class="controls-heading">
+          <div>
+            <p class="section-kicker">Composition</p>
+            <h2>Choose the parts</h2>
+          </div>
+          <div class="compact-actions">
+            <button id="reset" class="text-button" type="button">Reset</button>
+            <button id="randomize" class="text-button text-button-accent" type="button">Surprise me</button>
+          </div>
+        </div>
+
+        <form id="avatar-form">
+          <fieldset class="filter-fieldset">
+            <legend>Catalog filter</legend>
+            <div class="segmented" role="radiogroup" aria-label="Filter parts by style">
+              <label><input type="radio" name="catalog_gender" value="all" checked><span>All</span></label>
+              <label><input type="radio" name="catalog_gender" value="male"><span>Male</span></label>
+              <label><input type="radio" name="catalog_gender" value="female"><span>Female</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field-grid">
+            <label class="field">
+              <span>Face shape</span>
+              <select name="style"></select>
+            </label>
+            <label class="field field-color">
+              <span>Skin color</span>
+              <input name="skin_color" type="color" value="#EDC092">
+            </label>
+            <label class="field">
+              <span>Top type</span>
+              <select name="top_kind">
+                <option value="hair">Hair</option>
+                <option value="hat">Hat</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Top</span>
+              <select name="top"></select>
+            </label>
+            <label class="field">
+              <span>Clothing</span>
+              <select name="clothing"></select>
+            </label>
+            <label class="field">
+              <span>Facial hair</span>
+              <select name="facial_hair"></select>
+            </label>
+            <label class="field">
+              <span>Eyes</span>
+              <select name="eyes"></select>
+            </label>
+            <label class="field">
+              <span>Eyebrows</span>
+              <select name="eyebrows"></select>
+            </label>
+            <label class="field">
+              <span>Nose</span>
+              <select name="nose"></select>
+            </label>
+            <label class="field">
+              <span>Mouth</span>
+              <select name="mouth"></select>
+            </label>
+            <label class="field">
+              <span>Accessory</span>
+              <select name="accessory"></select>
+            </label>
+            <label class="field">
+              <span>Necklace</span>
+              <select name="necklace"></select>
+            </label>
+          </div>
+        </form>
+
+        <div class="payload-row">
+          <button id="copy-json" class="text-button" type="button">Copy avatar JSON</button>
+          <span id="copy-state" role="status"></span>
+        </div>
+      </section>
+    </section>
+
+    <section id="api" class="api-section">
+      <div>
+        <p class="eyebrow">Designed to be extended</p>
+        <h2>Use the renderer anywhere.</h2>
+        <p>POST the same JSON produced by the builder and receive a complete SVG. The repository includes the Python engine, API handler, frontend components, tests, and contribution guides.</p>
+      </div>
+      <pre><code>const svg = await fetch("/api/avatar", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({
+    top_kind: "hair",
+    top: "MALE_CUSTOM_HAIR_187",
+    skin_color: "#EDC092"
+  })
+}).then(response =&gt; response.text());</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <span>Built for remixing.</span>
+    <span>MIT licensed · Contributions welcome</span>
+  </footer>
+
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

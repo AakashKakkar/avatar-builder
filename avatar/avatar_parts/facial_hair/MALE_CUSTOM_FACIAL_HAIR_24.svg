@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 5.52 5.52" style="enable-background:new 0 0 5.52 5.52;" xml:space="preserve">
+
+<radialGradient id="SVGID_1_" cx="2.7604" cy="2.7604" r="2.7604" gradientUnits="userSpaceOnUse">
+
+	<stop offset="0" style="stop-color:#FFFBCC"/>
+
+	<stop offset="0.1146" style="stop-color:#FBF2BB"/>
+
+	<stop offset="0.3413" style="stop-color:#F0D98E"/>
+
+	<stop offset="0.3708" style="stop-color:#EED688"/>
+
+	<stop offset="0.6854" style="stop-color:#EBBB10"/>
+
+	<stop offset="1" style="stop-color:#C3922E"/>
+
+</radialGradient>
+
+<circle style="fill:url(#SVGID_1_);" cx="2.76" cy="2.76" r="2.76" transform="translate(19.666116000000002,55.19361000000001)"/>
+
+</svg>

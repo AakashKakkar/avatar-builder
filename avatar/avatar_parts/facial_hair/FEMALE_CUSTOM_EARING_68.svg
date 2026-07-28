@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g id="parent" transform="translate(-49,-72)"><g id="base">
+
+</g>
+
+<g id="ref">
+
+</g>
+
+<g id="design">
+
+	<g>
+
+		
+
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="50.942" y1="146.2757" x2="53.7485" y2="146.2757" gradientTransform="matrix(0.9984 0.0572 -0.0572 0.9984 28.8886 -13.4959)">
+
+			<stop offset="5.618000e-03" style="stop-color:#FBC926"/>
+
+			<stop offset="0.2528" style="stop-color:#FFFBCC"/>
+
+			<stop offset="0.3045" style="stop-color:#F8F0BB"/>
+
+			<stop offset="0.4072" style="stop-color:#E7D28E"/>
+
+			<stop offset="0.55" style="stop-color:#CCA246"/>
+
+			<stop offset="0.5955" style="stop-color:#C3922E"/>
+
+			<stop offset="0.8708" style="stop-color:#EED688"/>
+
+			<stop offset="1" style="stop-color:#FFFBCC"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_1_);" d="M72.78,131.46c-0.22,0-0.41,1.3-0.45,2c-0.17,0.09-0.34,0.07-0.54,0.25    c-0.24,0.21-0.32,0.51-0.35,0.72l-0.29,5.07l2.08,0.12l0.29-5.07c0-0.07,0.01-0.52-0.35-0.84c-0.14-0.13-0.25-0.15-0.33-0.2    C72.87,132.83,73,131.46,72.78,131.46z"/>
+
+		<g>
+
+			
+
+				<linearGradient id="SVGID_00000026144033204332629210000017065185431620317622_" gradientUnits="userSpaceOnUse" x1="57.88" y1="154.2995" x2="84.3803" y2="154.2995">
+
+				<stop offset="5.618000e-03" style="stop-color:#FBC926"/>
+
+				<stop offset="0.2528" style="stop-color:#FFFBCC"/>
+
+				<stop offset="0.3045" style="stop-color:#F8F0BB"/>
+
+				<stop offset="0.4072" style="stop-color:#E7D28E"/>
+
+				<stop offset="0.55" style="stop-color:#CCA246"/>
+
+				<stop offset="0.5955" style="stop-color:#C3922E"/>
+
+				<stop offset="0.8708" style="stop-color:#EED688"/>
+
+				<stop offset="1" style="stop-color:#FFFBCC"/>
+
+			</linearGradient>
+
+			<path style="fill:url(#SVGID_00000026144033204332629210000017065185431620317622_);" d="M71.13,169.51     c-7.31,0-13.25-6.83-13.25-15.21c0-8.39,5.94-15.21,13.25-15.21c7.31,0,13.25,6.83,13.25,15.21     C84.38,162.69,78.44,169.51,71.13,169.51z M71.13,140.06c-6.77,0-12.28,6.39-12.28,14.24c0,7.85,5.51,14.24,12.28,14.24     s12.28-6.39,12.28-14.24C83.41,146.45,77.9,140.06,71.13,140.06z"/>
+
+		</g>
+
+		
+
+			<radialGradient id="SVGID_00000041996743580038887160000006660002841162928027_" cx="70.8331" cy="168.2613" r="6.2833" gradientTransform="matrix(1 0 0 0.8102 0 31.9359)" gradientUnits="userSpaceOnUse">
+
+			<stop offset="0" style="stop-color:#3B3B3B"/>
+
+			<stop offset="0.9972" style="stop-color:#0C0B08"/>
+
+		</radialGradient>
+
+		
+
+			<ellipse style="fill:url(#SVGID_00000041996743580038887160000006660002841162928027_);" cx="70.83" cy="168.26" rx="6.22" ry="5.1"/>
+
+		<g>
+
+			
+
+				<linearGradient id="SVGID_00000053532179712925806210000003336388045618561937_" gradientUnits="userSpaceOnUse" x1="64.126" y1="168.261" x2="77.5412" y2="168.261">
+
+				<stop offset="5.618000e-03" style="stop-color:#FBC926"/>
+
+				<stop offset="0.2528" style="stop-color:#FFFBCC"/>
+
+				<stop offset="0.3045" style="stop-color:#F8F0BB"/>
+
+				<stop offset="0.4072" style="stop-color:#E7D28E"/>
+
+				<stop offset="0.55" style="stop-color:#CCA246"/>
+
+				<stop offset="0.5955" style="stop-color:#C3922E"/>
+
+				<stop offset="0.8708" style="stop-color:#EED688"/>
+
+				<stop offset="1" style="stop-color:#FFFBCC"/>
+
+			</linearGradient>
+
+			<path style="fill:url(#SVGID_00000053532179712925806210000003336388045618561937_);" d="M70.83,173.85     c-3.7,0-6.71-2.51-6.71-5.59c0-3.08,3.01-5.59,6.71-5.59c3.7,0,6.71,2.51,6.71,5.59C77.54,171.34,74.53,173.85,70.83,173.85z      M70.83,163.64c-3.16,0-5.74,2.07-5.74,4.62c0,2.55,2.57,4.62,5.74,4.62s5.74-2.07,5.74-4.62     C76.57,165.71,74,163.64,70.83,163.64z"/>
+
+		</g>
+
+		<path style="opacity:0.08;fill:#FFFFFF;" d="M68.19,166.74c-0.07,0.23-0.15,0.6-0.12,1.07c0.01,0.18-0.2,0.28-0.35,0.18    c-0.3-0.22-0.69-0.56-0.95-0.94c-0.07-0.1-0.05-0.24,0.06-0.3c0.34-0.21,0.83-0.26,1.15-0.27    C68.12,166.47,68.23,166.61,68.19,166.74z"/>
+
+	</g>
+
+	<g>
+
+		
+
+			<linearGradient id="SVGID_00000164506022501556763780000005479060039929390486_" gradientUnits="userSpaceOnUse" x1="50.942" y1="146.2757" x2="53.7485" y2="146.2757" gradientTransform="matrix(-0.9984 0.0572 0.0572 0.9984 235.1114 -13.4959)">
+
+			<stop offset="5.618000e-03" style="stop-color:#FBC926"/>
+
+			<stop offset="0.2528" style="stop-color:#FFFBCC"/>
+
+			<stop offset="0.3045" style="stop-color:#F8F0BB"/>
+
+			<stop offset="0.4072" style="stop-color:#E7D28E"/>
+
+			<stop offset="0.55" style="stop-color:#CCA246"/>
+
+			<stop offset="0.5955" style="stop-color:#C3922E"/>
+
+			<stop offset="0.8708" style="stop-color:#EED688"/>
+
+			<stop offset="1" style="stop-color:#FFFBCC"/>
+
+		</linearGradient>
+
+		<path style="fill:url(#SVGID_00000164506022501556763780000005479060039929390486_);" d="M191.22,131.46c0.22,0,0.41,1.3,0.45,2    c0.17,0.09,0.34,0.07,0.54,0.25c0.24,0.21,0.32,0.51,0.35,0.72l0.29,5.07l-2.08,0.12l-0.29-5.07c0-0.07-0.01-0.52,0.35-0.84    c0.14-0.13,0.25-0.15,0.33-0.2C191.13,132.83,191,131.46,191.22,131.46z"/>
+
+		<g>
+
+			
+
+				<linearGradient id="SVGID_00000018933814515442233500000000305173143884594320_" gradientUnits="userSpaceOnUse" x1="57.88" y1="154.2995" x2="84.3803" y2="154.2995" gradientTransform="matrix(-1 0 0 1 264 0)">
+
+				<stop offset="5.618000e-03" style="stop-color:#FBC926"/>
+
+				<stop offset="0.2528" style="stop-color:#FFFBCC"/>
+
+				<stop offset="0.3045" style="stop-color:#F8F0BB"/>
+
+				<stop offset="0.4072" style="stop-color:#E7D28E"/>
+
+				<stop offset="0.55" style="stop-color:#CCA246"/>
+
+				<stop offset="0.5955" style="stop-color:#C3922E"/>
+
+				<stop offset="0.8708" style="stop-color:#EED688"/>
+
+				<stop offset="1" style="stop-color:#FFFBCC"/>
+
+			</linearGradient>
+
+			<path style="fill:url(#SVGID_00000018933814515442233500000000305173143884594320_);" d="M179.62,154.3     c0-8.39,5.94-15.21,13.25-15.21c7.31,0,13.25,6.83,13.25,15.21c0,8.39-5.94,15.21-13.25,15.21     C185.56,169.51,179.62,162.69,179.62,154.3z M180.59,154.3c0,7.85,5.51,14.24,12.28,14.24s12.28-6.39,12.28-14.24     c0-7.85-5.51-14.24-12.28-14.24S180.59,146.45,180.59,154.3z"/>
+
+		</g>
+
+		
+
+			<radialGradient id="SVGID_00000010277966687031542580000004021198201816400809_" cx="70.8331" cy="168.2613" r="6.2833" gradientTransform="matrix(-1 0 0 0.8102 264 31.9359)" gradientUnits="userSpaceOnUse">
+
+			<stop offset="0" style="stop-color:#3B3B3B"/>
+
+			<stop offset="0.9972" style="stop-color:#0C0B08"/>
+
+		</radialGradient>
+
+		
+
+			<ellipse style="fill:url(#SVGID_00000010277966687031542580000004021198201816400809_);" cx="193.17" cy="168.26" rx="6.22" ry="5.1"/>
+
+		<g>
+
+			
+
+				<linearGradient id="SVGID_00000109725251041798647430000016001763024302526608_" gradientUnits="userSpaceOnUse" x1="64.126" y1="168.261" x2="77.5412" y2="168.261" gradientTransform="matrix(-1 0 0 1 264 0)">
+
+				<stop offset="5.618000e-03" style="stop-color:#FBC926"/>
+
+				<stop offset="0.2528" style="stop-color:#FFFBCC"/>
+
+				<stop offset="0.3045" style="stop-color:#F8F0BB"/>
+
+				<stop offset="0.4072" style="stop-color:#E7D28E"/>
+
+				<stop offset="0.55" style="stop-color:#CCA246"/>
+
+				<stop offset="0.5955" style="stop-color:#C3922E"/>
+
+				<stop offset="0.8708" style="stop-color:#EED688"/>
+
+				<stop offset="1" style="stop-color:#FFFBCC"/>
+
+			</linearGradient>
+
+			<path style="fill:url(#SVGID_00000109725251041798647430000016001763024302526608_);" d="M186.46,168.26     c0-3.08,3.01-5.59,6.71-5.59s6.71,2.51,6.71,5.59c0,3.08-3.01,5.59-6.71,5.59S186.46,171.34,186.46,168.26z M187.43,168.26     c0,2.55,2.57,4.62,5.74,4.62c3.16,0,5.74-2.07,5.74-4.62c0-2.55-2.57-4.62-5.74-4.62C190,163.64,187.43,165.71,187.43,168.26z"/>
+
+		</g>
+
+		<path style="opacity:0.08;fill:#FFFFFF;" d="M195.81,166.74c0.07,0.23,0.15,0.6,0.12,1.07c-0.01,0.18,0.2,0.28,0.35,0.18    c0.3-0.22,0.69-0.56,0.95-0.94c0.07-0.1,0.05-0.24-0.06-0.3c-0.34-0.21-0.83-0.26-1.15-0.27    C195.88,166.47,195.77,166.61,195.81,166.74z"/>
+
+	</g>
+
+</g>
+
+</g></svg>

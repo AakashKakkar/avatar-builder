@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 200 96.9" style="enable-background:new 0 0 200 96.9;" xml:space="preserve">
+
+<g id="Avataaar_x2F_Default">
+
+	<g id="Body" transform="translate(32.000000, 36.000000)">
+
+		<defs>
+
+			<filter id="Adobe_OpacityMaskFilter" filterUnits="userSpaceOnUse" x="-64" y="-183.1" width="264" height="244">
+
+				<feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+
+			</filter>
+
+		</defs>
+
+		
+
+			<mask maskUnits="userSpaceOnUse" x="-64" y="-183.1" width="264" height="244" id="mask-2_00000110447224418600538660000000953592757728723104_">
+
+			<g style="filter:url(#Adobe_OpacityMaskFilter);">
+
+				
+
+					<path id="path-1_00000033326785326424235930000011844306754140914595_" style="fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;stroke:#000000;stroke-width:0.25;" d="       M68-183.1c30.9,0,56,25.1,56,56l0,6.2c5.7,1,10,5.9,10,11.8v14c0,6.1-4.5,11.1-10.3,11.9c-2.1,19.8-14.5,36.5-31.7,44.7l0,18.4       h4c39.8,0,72,32.2,72,72v9H-32v-9c0-39.8,32.2-72,72-72h4l0-18.4c-17.2-8.2-29.6-24.9-31.7-44.7C6.5-84,2-89,2-95.1v-14       c0-5.9,4.3-10.9,10-11.8l0-6.2C12-158,37.1-183.1,68-183.1z"/>
+
+			</g>
+
+		</mask>
+
+		<g id="Skin-Color" style="mask:url(#mask-2_00000110447224418600538660000000953592757728723104_);">
+
+			<g id="Color" transform="translate(-32.000000, 0.000000)">
+
+				<rect x="-32" y="-183.1" style="fill:none;" width="264" height="244"/>
+
+			</g>
+
+		</g>
+
+	</g>
+
+	<g id="Clothing" transform="translate(0.000000, 170.000000)">
+
+	</g>
+
+	<g id="Face" transform="translate(76.000000, 82.000000)">
+
+		<g id="Mouth" transform="translate(2.000000, 52.000000)">
+
+		</g>
+
+		<g id="Nose" transform="translate(28.000000, 40.000000)">
+
+		</g>
+
+		<g id="Eyes" transform="translate(0.000000, 8.000000)">
+
+		</g>
+
+		<g id="Eyebrow">
+
+		</g>
+
+	</g>
+
+	<g id="Top">
+
+	</g>
+
+</g>
+
+<g transform="translate(32.266254,13.232120000000009)">
+
+	<g>
+
+		<path style="fill:#DF7871;" d="M135.1,32.8c0,0,5.2,30.3-1,57.8H166c0,0-2.1-52.3-13.4-66.1c0,0,20.6,4.1,29.9,13.8     c0,0,3.9-20.4-20.1-24.4l-17-4C145.4,9.9,156.8,12.1,135.1,32.8z"/>
+
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#251F35;" d="M57.9,8"/>
+
+		<path style="fill-rule:evenodd;clip-rule:evenodd;fill:#251F35;" d="M200.2,97.2c0,0,3.2-31.3-13.5-54.8c0,0-10.3-13.8-34-17.9     c0,0,11.3,33.1,13.4,66.1h-31.9c0,0,9.3-20.7,2.1-60.6c0,0-51.2,31.5-70.8-18.1c0,0-2.4,4.3-26.1,9.8c0,0-33,9.6-37.1,35.8     c0,0-4,22.5-3,39.5"/>
+
+		<path style="fill:#F7A099;" d="M99.6,8.9L99.6,8.9c-0.1,0-0.2,0-0.2,0S83.8,7,76.9,3.3c-0.2-0.1-0.3-0.2-0.4-0.3     c-0.6-0.6-1.4-0.7-2-0.1l0,0l0,0c-4.2,2.2-13,8-11.2,12.5c2.4,6.1,6,13.5,15.1,18.9c0,0,14.1,14.5,60.6-0.4     c0.3-0.1,0.5-0.3,0.7-0.6c1.7-2.1,4.6-4,6.7-9.6c2.4-6.3,3-4,2-14c-0.1-0.6-1.6-3.2-3-4c-6-4-21.7-5.2-22-4     C123.4,1.9,110.4,10.9,99.6,8.9z"/>
+
+	</g>
+
+	<path style="opacity:0.5;fill:#020202;enable-background:new    ;" d="M28.4,81.9c0,0,13-15,26-2c0,0,38,15,58,1c0,0-31,10-57-4    C55.4,76.9,35.4,60.9,28.4,81.9z"/>
+
+	
+
+		<line style="opacity:0.51;fill:none;stroke:#020202;stroke-miterlimit:10;enable-background:new    ;" x1="7.5" y1="45.9" x2="33.4" y2="46.9"/>
+
+	<path style="opacity:0.5;fill:#020202;stroke:#020202;stroke-miterlimit:10;enable-background:new    ;" d="M177.9,42.4    c0,0,12,2,7,12L177.9,42.4z"/>
+
+	<path style="opacity:0.5;fill:#020202;stroke:#020202;stroke-miterlimit:10;enable-background:new    ;" d="M152.9,24.4    c0,0,14,42,13,66C165.9,90.4,173.9,68.4,152.9,24.4z"/>
+
+	<path style="opacity:0.5;fill:#020202;enable-background:new    ;" d="M1.9,78.4c0,0-1-22,5-30C6.9,48.4,2.9,58.4,1.9,78.4z"/>
+
+</g>
+
+</svg>

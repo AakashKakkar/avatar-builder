@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 91.08 25.4" style="enable-background:new 0 0 91.08 25.4;" xml:space="preserve">
+
+<g transform="translate(39.136241,51.66171)">
+
+	
+
+		<radialGradient id="SVGID_1_" cx="78.6743" cy="75.6727" r="11.6676" gradientTransform="matrix(1.0959 -0.2014 0.2137 0.9496 -24.1507 -43.3076)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#ED5C5C"/>
+
+		<stop offset="0.2058" style="stop-color:#EE605E;stop-opacity:0.791"/>
+
+		<stop offset="0.3903" style="stop-color:#EF6A66;stop-opacity:0.6036"/>
+
+		<stop offset="0.5668" style="stop-color:#F27D72;stop-opacity:0.4244"/>
+
+		<stop offset="0.7382" style="stop-color:#F79683;stop-opacity:0.2502"/>
+
+		<stop offset="0.9045" style="stop-color:#FCB799;stop-opacity:0.0813"/>
+
+		<stop offset="0.9846" style="stop-color:#FFCAA6;stop-opacity:0"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_1_);" d="M90.75,9.52c1.58,6.21-2.75,12.67-9.66,14.42c-6.91,1.75-13.79-1.86-15.37-8.07    s2.75-12.67,9.66-14.42C82.3-0.3,89.18,3.31,90.75,9.52z"/>
+
+	
+
+		<radialGradient id="SVGID_00000129928059213921147560000010996495530916236719_" cx="-90.5364" cy="90.6109" r="12.6776" gradientTransform="matrix(-1.0959 -0.2014 -0.2137 0.9496 -65.9095 -91.5763)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#ED5C5C"/>
+
+		<stop offset="0.2058" style="stop-color:#EE605E;stop-opacity:0.791"/>
+
+		<stop offset="0.3903" style="stop-color:#EF6A66;stop-opacity:0.6036"/>
+
+		<stop offset="0.5668" style="stop-color:#F27D72;stop-opacity:0.4244"/>
+
+		<stop offset="0.7382" style="stop-color:#F79683;stop-opacity:0.2502"/>
+
+		<stop offset="0.9045" style="stop-color:#FCB799;stop-opacity:0.0813"/>
+
+		<stop offset="0.9846" style="stop-color:#FFCAA6;stop-opacity:0"/>
+
+	</radialGradient>
+
+	<path style="fill:url(#SVGID_00000129928059213921147560000010996495530916236719_);" d="M0.35,9.25    C-1.36,16,3.34,23.01,10.85,24.92s14.99-2.02,16.7-8.77c1.71-6.75-2.99-13.76-10.5-15.67S2.06,2.5,0.35,9.25z"/>
+
+	<g>
+
+		<path style="fill:#EE4DAC;" d="M18.09,13.89c-0.79,1.49-2.25,3.33-4.7,5.62c-0.15,0.14-0.3,0.28-0.46,0.43     c0,0-4.87-3.99-5.96-7.48c-0.35-1.13-0.31-2.21,0.43-3.09c0,0,0,0,0,0c0.39-0.32,0.89-0.59,1.52-0.83     c2.41-0.51,3.82,1.83,3.82,1.83s1.67-2.85,3.72-1.72C17.77,9.36,19.38,10.81,18.09,13.89z"/>
+
+		<path style="fill:#EEEEEE;" d="M15.27,9.43c1.41,0.01,2.55,0.8,2.54,1.77c0,0.37-0.17,0.72-0.46,1.01     c0.03-0.12,0.05-0.24,0.05-0.36c0.01-1.17-1.32-2.12-2.95-2.13c-0.24,0-0.47,0.02-0.69,0.05C14.17,9.56,14.7,9.43,15.27,9.43z"/>
+
+	</g>
+
+	<g>
+
+		<path style="fill:#EE4DAC;" d="M71.91,13.89c0.79,1.49,2.25,3.33,4.7,5.62c0.15,0.14,0.3,0.28,0.46,0.43c0,0,4.87-3.99,5.96-7.48     c0.35-1.13,0.31-2.21-0.43-3.09c0,0,0,0,0,0c-0.39-0.32-0.89-0.59-1.52-0.83c-2.41-0.51-3.82,1.83-3.82,1.83s-1.67-2.85-3.72-1.72     C72.23,9.36,70.62,10.81,71.91,13.89z"/>
+
+		<path style="fill:#EEEEEE;" d="M74.74,9.43c-1.41,0.01-2.55,0.8-2.54,1.77c0,0.37,0.17,0.72,0.46,1.01     c-0.03-0.12-0.05-0.24-0.05-0.36c-0.01-1.17,1.32-2.12,2.95-2.13c0.24,0,0.47,0.02,0.69,0.05C75.83,9.56,75.3,9.43,74.74,9.43z"/>
+
+	</g>
+
+</g>
+
+</svg>

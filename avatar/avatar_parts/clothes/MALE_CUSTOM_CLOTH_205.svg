@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Generator: Adobe Illustrator 26.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+
+	 viewBox="0 0 200 96.93" style="enable-background:new 0 0 200 96.93;" xml:space="preserve">
+
+<style type="text/css">
+
+	.st0_MALE_CUSTOM_CLOTH_205{fill:#FAFAF9;}
+
+	.st1_MALE_CUSTOM_CLOTH_205{fill:#B08965;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st2_MALE_CUSTOM_CLOTH_205{fill:#020001;}
+
+	.st3_MALE_CUSTOM_CLOTH_205{fill:#94745D;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st4_MALE_CUSTOM_CLOTH_205{fill:#483528;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st5_MALE_CUSTOM_CLOTH_205{fill:#473126;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st6_MALE_CUSTOM_CLOTH_205{fill:#9B9B9C;}
+
+	.st7_MALE_CUSTOM_CLOTH_205{opacity:0.39;fill:#231F20;}
+
+	.st8_MALE_CUSTOM_CLOTH_205{fill:#422714;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st9_MALE_CUSTOM_CLOTH_205{fill:#A46843;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st10_MALE_CUSTOM_CLOTH_205{fill:#8A583C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st11_MALE_CUSTOM_CLOTH_205{fill:#242540;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st12_MALE_CUSTOM_CLOTH_205{fill:#4A2F20;}
+
+	.st13_MALE_CUSTOM_CLOTH_205{fill:#474861;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st14_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st15_MALE_CUSTOM_CLOTH_205{fill:#0A0403;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st16_MALE_CUSTOM_CLOTH_205{fill:#FFD4B8;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st17_MALE_CUSTOM_CLOTH_205{opacity:0.1;}
+
+	.st18_MALE_CUSTOM_CLOTH_205{opacity:0.08;}
+
+	.st19_MALE_CUSTOM_CLOTH_205{fill:#C69D82;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st20_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#7A6150;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st21_MALE_CUSTOM_CLOTH_205{fill:#AEA1A0;}
+
+	.st22_MALE_CUSTOM_CLOTH_205{fill:#6D6561;}
+
+	.st23_MALE_CUSTOM_CLOTH_205{fill:#806E6C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st24_MALE_CUSTOM_CLOTH_205{opacity:0.13;}
+
+	.st25_MALE_CUSTOM_CLOTH_205{fill:#534E4B;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st26_MALE_CUSTOM_CLOTH_205{fill:#1D1A1D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st27_MALE_CUSTOM_CLOTH_205{fill:#7B1D32;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st28_MALE_CUSTOM_CLOTH_205{fill:#995A3A;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st29_MALE_CUSTOM_CLOTH_205{fill:#060B14;}
+
+	.st30_MALE_CUSTOM_CLOTH_205{fill:#B58970;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st31_MALE_CUSTOM_CLOTH_205{opacity:0.11;}
+
+	.st32_MALE_CUSTOM_CLOTH_205{fill:#694F40;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st33_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#4D3A2F;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st34_MALE_CUSTOM_CLOTH_205{fill:#4D3A2F;}
+
+	.st35_MALE_CUSTOM_CLOTH_205{fill:#E5E4EB;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st36_MALE_CUSTOM_CLOTH_205{fill:#A7A4AB;}
+
+	.st37_MALE_CUSTOM_CLOTH_205{opacity:0.14;}
+
+	.st38_MALE_CUSTOM_CLOTH_205{fill:#CDBAB3;}
+
+	.st39_MALE_CUSTOM_CLOTH_205{fill:#BD663F;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st40_MALE_CUSTOM_CLOTH_205{fill:#8C4C2F;}
+
+	.st41_MALE_CUSTOM_CLOTH_205{fill:#8E4525;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st42_MALE_CUSTOM_CLOTH_205{fill:#D2CED6;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st43_MALE_CUSTOM_CLOTH_205{opacity:0.06;}
+
+	.st44_MALE_CUSTOM_CLOTH_205{fill:#756B7C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st45_MALE_CUSTOM_CLOTH_205{opacity:0.35;fill:#21222D;}
+
+	.st46_MALE_CUSTOM_CLOTH_205{fill:#21222D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st47_MALE_CUSTOM_CLOTH_205{opacity:0.13;fill:#21222D;}
+
+	.st48_MALE_CUSTOM_CLOTH_205{opacity:0.58;fill:#37333B;}
+
+	.st49_MALE_CUSTOM_CLOTH_205{opacity:0.21;}
+
+	.st50_MALE_CUSTOM_CLOTH_205{fill:#FDFFFE;}
+
+	.st51_MALE_CUSTOM_CLOTH_205{fill:#434D5A;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st52_MALE_CUSTOM_CLOTH_205{fill:#0F0F11;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st53_MALE_CUSTOM_CLOTH_205{fill:#11131C;}
+
+	.st54_MALE_CUSTOM_CLOTH_205{fill:#21222D;}
+
+	.st55_MALE_CUSTOM_CLOTH_205{opacity:0.27;}
+
+	.st56_MALE_CUSTOM_CLOTH_205{fill:#734B68;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st57_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st58_MALE_CUSTOM_CLOTH_205{fill:#B5A87F;}
+
+	.st59_MALE_CUSTOM_CLOTH_205{opacity:0.19;}
+
+	.st60_MALE_CUSTOM_CLOTH_205{fill:#292929;}
+
+	.st61_MALE_CUSTOM_CLOTH_205{fill:#3A5236;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st62_MALE_CUSTOM_CLOTH_205{fill:#924B4E;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st63_MALE_CUSTOM_CLOTH_205{fill:#F5F4F7;}
+
+	.st64_MALE_CUSTOM_CLOTH_205{opacity:0.15;fill:#231F20;}
+
+	.st65_MALE_CUSTOM_CLOTH_205{fill:#1C1C1A;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st66_MALE_CUSTOM_CLOTH_205{opacity:0.23;}
+
+	.st67_MALE_CUSTOM_CLOTH_205{fill:#8BB065;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st68_MALE_CUSTOM_CLOTH_205{fill:#79945D;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st69_MALE_CUSTOM_CLOTH_205{fill:#384828;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st70_MALE_CUSTOM_CLOTH_205{fill:#374726;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st71_MALE_CUSTOM_CLOTH_205{fill:#2C4214;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st72_MALE_CUSTOM_CLOTH_205{fill:#4374A4;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st73_MALE_CUSTOM_CLOTH_205{fill:#3C648A;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st74_MALE_CUSTOM_CLOTH_205{fill:#402424;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st75_MALE_CUSTOM_CLOTH_205{fill:#20244A;}
+
+	.st76_MALE_CUSTOM_CLOTH_205{fill:#613838;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st77_MALE_CUSTOM_CLOTH_205{fill:#523C2E;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st78_MALE_CUSTOM_CLOTH_205{fill:#38291F;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st79_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#140F0B;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st80_MALE_CUSTOM_CLOTH_205{fill:#733835;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st81_MALE_CUSTOM_CLOTH_205{fill:#3D1E1C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st82_MALE_CUSTOM_CLOTH_205{fill:#7B1D6D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st83_MALE_CUSTOM_CLOTH_205{fill:#CCC14D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st84_MALE_CUSTOM_CLOTH_205{fill:#7081B5;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st85_MALE_CUSTOM_CLOTH_205{fill:#404A69;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st86_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#2F364D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st87_MALE_CUSTOM_CLOTH_205{fill:#2F364D;}
+
+	.st88_MALE_CUSTOM_CLOTH_205{opacity:0.64;}
+
+	.st89_MALE_CUSTOM_CLOTH_205{fill:#9E288D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st90_MALE_CUSTOM_CLOTH_205{fill:#61195F;}
+
+	.st91_MALE_CUSTOM_CLOTH_205{fill:#8E258B;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st92_MALE_CUSTOM_CLOTH_205{fill:#689BDE;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st93_MALE_CUSTOM_CLOTH_205{fill:#4B5373;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st94_MALE_CUSTOM_CLOTH_205{fill:#926B4B;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st95_MALE_CUSTOM_CLOTH_205{fill:#B18DF7;}
+
+	.st96_MALE_CUSTOM_CLOTH_205{fill:#1A1B1C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st97_MALE_CUSTOM_CLOTH_205{fill:#65B0A5;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st98_MALE_CUSTOM_CLOTH_205{fill:#5D948C;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st99_MALE_CUSTOM_CLOTH_205{fill:#284843;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st100_MALE_CUSTOM_CLOTH_205{fill:#264742;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st101_MALE_CUSTOM_CLOTH_205{fill:#14423B;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st102_MALE_CUSTOM_CLOTH_205{fill:#193C66;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st103_MALE_CUSTOM_CLOTH_205{opacity:0.22;fill:#231F20;}
+
+	.st104_MALE_CUSTOM_CLOTH_205{fill:#0E2138;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st105_MALE_CUSTOM_CLOTH_205{fill:#5C253F;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st106_MALE_CUSTOM_CLOTH_205{fill:#03060A;}
+
+	.st107_MALE_CUSTOM_CLOTH_205{fill:#6E2345;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st108_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#240B19;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st109_MALE_CUSTOM_CLOTH_205{fill:#65B0A5;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st110_MALE_CUSTOM_CLOTH_205{fill:#14423B;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st111_MALE_CUSTOM_CLOTH_205{fill:#993A3A;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st112_MALE_CUSTOM_CLOTH_205{fill:#70B593;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st113_MALE_CUSTOM_CLOTH_205{fill:#406955;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st114_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#2F4D3E;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st115_MALE_CUSTOM_CLOTH_205{fill:#2F4D3E;}
+
+	.st116_MALE_CUSTOM_CLOTH_205{fill:#34739C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st117_MALE_CUSTOM_CLOTH_205{fill:#152F40;}
+
+	.st118_MALE_CUSTOM_CLOTH_205{fill:#19445E;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st119_MALE_CUSTOM_CLOTH_205{opacity:0.58;fill:#8C4C2F;}
+
+	.st120_MALE_CUSTOM_CLOTH_205{fill:#5A1C3F;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st121_MALE_CUSTOM_CLOTH_205{fill:#8E9E30;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st122_MALE_CUSTOM_CLOTH_205{fill:#3E2752;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st123_MALE_CUSTOM_CLOTH_205{fill:#4B7392;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st124_MALE_CUSTOM_CLOTH_205{fill:#1B1C17;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st125_MALE_CUSTOM_CLOTH_205{fill:#B06565;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st126_MALE_CUSTOM_CLOTH_205{fill:#945D5D;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st127_MALE_CUSTOM_CLOTH_205{fill:#482828;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st128_MALE_CUSTOM_CLOTH_205{fill:#472626;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st129_MALE_CUSTOM_CLOTH_205{fill:#421414;stroke:#020001;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st130_MALE_CUSTOM_CLOTH_205{fill:#5E153D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st131_MALE_CUSTOM_CLOTH_205{fill:#47102D;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st132_MALE_CUSTOM_CLOTH_205{fill:#7960A8;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st133_MALE_CUSTOM_CLOTH_205{fill:#1A0610;}
+
+	.st134_MALE_CUSTOM_CLOTH_205{fill:#B18DF7;stroke:#1A1B1C;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st135_MALE_CUSTOM_CLOTH_205{fill:#3A4969;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st136_MALE_CUSTOM_CLOTH_205{fill:#1F2B40;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st137_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#1C2432;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st138_MALE_CUSTOM_CLOTH_205{fill:#2B0E1F;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st139_MALE_CUSTOM_CLOTH_205{fill:#B88B2B;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st140_MALE_CUSTOM_CLOTH_205{fill:#99BA30;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st141_MALE_CUSTOM_CLOTH_205{fill:#04070D;}
+
+	.st142_MALE_CUSTOM_CLOTH_205{fill:#B55959;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st143_MALE_CUSTOM_CLOTH_205{fill:#694040;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st144_MALE_CUSTOM_CLOTH_205{fill:none;stroke:#4D2F2F;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st145_MALE_CUSTOM_CLOTH_205{fill:#4D2F2F;}
+
+	.st146_MALE_CUSTOM_CLOTH_205{fill:#807977;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st147_MALE_CUSTOM_CLOTH_205{fill:#5E5B58;}
+
+	.st148_MALE_CUSTOM_CLOTH_205{fill:#5E5B59;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st149_MALE_CUSTOM_CLOTH_205{fill:#A277F7;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st150_MALE_CUSTOM_CLOTH_205{fill:#9E9421;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st151_MALE_CUSTOM_CLOTH_205{fill:#124252;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st152_MALE_CUSTOM_CLOTH_205{fill:#927233;stroke:#21222D;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st153_MALE_CUSTOM_CLOTH_205{fill:#B37AB3;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+	.st154_MALE_CUSTOM_CLOTH_205{fill:#17101C;stroke:#000000;stroke-width:0.25;stroke-miterlimit:10;}
+
+</style>
+
+<g id="Layer_1" transform="translate(32,14.0)">
+
+	<g>
+
+		<path class="st153_MALE_CUSTOM_CLOTH_205" d="M142.48,66.83c0,0-10.83,21.91-11.48,21.91s-12.39,8.19-12.39,8.19H81.39c0,0-11.74-8.19-12.39-8.19
+
+			S57.52,66.83,57.52,66.83l9.91-25.57c0,0,3.53-16.04,10.96-9C87.52,43.74,100,44,100,44s12.48-0.26,21.61-11.74
+
+			c7.43-7.04,10.96,9,10.96,9L142.48,66.83z"/>
+
+		<path class="st64_MALE_CUSTOM_CLOTH_205" d="M74.22,71.07c0,0,0.98,7.7,6.98,11.99c3.42,2.45,5.28,3.79,10.85,6.79c0,0-7.91-0.68-12.71-4.4
+
+			C76.04,82.89,73.3,76.94,74.22,71.07z"/>
+
+		<path class="st154_MALE_CUSTOM_CLOTH_205" d="M81.39,96.93H0c0,0-0.72-5.58,0.46-21.43C1.7,62.39,7.43,49.61,15.91,37.87
+
+			c2.87-4.57,22.57-15.26,31.18-19.83c7.95-3.13,17.61-5.61,21.65-9C72.78,5.65,76,2.64,76,2.64v3.79c0,0,0.3,12.53,1.87,21.4
+
+			c0,0.03,0,0.06,0,0.09c0.1,2.29,0.99,4.46,2.48,6.2c2.03,2.38,4.97,7.27,5.48,16.01C87,59.78,81.39,96.93,81.39,96.93z"/>
+
+		<g>
+
+			<path d="M27.2,49.78c1.81,5.69,3.27,11.61,3.21,17.62c-0.7,9.73-2.47,19.68-0.66,29.44c0,0-0.98,0.18-0.98,0.18
+
+				c-1.62-9.92,0.36-19.84,1.27-29.63C30.22,61.42,28.88,55.49,27.2,49.78L27.2,49.78z"/>
+
+		</g>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M57.52,33.04c0,0-1.57,8.48-5.61,15.46c-1.57,5.8-5.22,12.73-2.09,24.86c3.13-6.92,3.65-15.52,4.7-20.16
+
+			C55.57,48.57,57.68,36.01,57.52,33.04z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M41.35,85.48c-0.71,3.84-0.96,8.02-1.03,11.45h-6.61c-0.08-3.59,0.35-8.04,2.42-11.19
+
+			C40.17,79.61,44,65.26,44,65.26C44.83,71.39,42.91,77,41.35,85.48z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M30.24,36.83c0,0,2.33,8.41,3.46,18.78c0.15,9.59,0,13.7,0,13.7s3.89-8.02,3.29-16.43
+
+			C36.39,44.46,30.24,36.83,30.24,36.83z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M67.3,30.47c0,0-1.76,11.92,3.52,19.31s4.54,20.24,3.13,30.67c0,0,0.2-15.65-4.7-28.17
+
+			S64.37,35.66,67.3,30.47z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M29.25,96.93h-13.5c-3.93-10.36-4.21-22.23-3.36-27.36c3.58,8.28,12.51,14.07,16.21,16.19
+
+			C28.48,89.6,28.61,93.43,29.25,96.93z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M30.13,68.72c-0.14,1.44-0.32,2.99-0.5,4.63c-0.06-0.42-1.89-13.03-4.06-19.31
+
+			c-2.22-6.39-2.22-6.39-2.22-6.39s2.94,3.25,5.69,9.04C29.83,60.38,30.51,64.93,30.13,68.72z"/>
+
+		<path class="st64_MALE_CUSTOM_CLOTH_205" d="M124.84,71.07c0,0-0.98,7.7-6.98,11.99c-3.42,2.45-5.28,3.79-10.85,6.79c0,0,7.91-0.68,12.71-4.4
+
+			C123.02,82.89,125.75,76.94,124.84,71.07z"/>
+
+		<path class="st154_MALE_CUSTOM_CLOTH_205" d="M118.61,96.93H200c0,0,0.72-5.58-0.46-21.43c-1.24-13.11-6.97-25.89-15.45-37.63
+
+			c-2.87-4.57-22.57-15.26-31.18-19.83c-7.95-3.13-17.61-5.61-21.65-9c-4.04-3.39-7.26-6.4-7.26-6.4v3.79c0,0-0.3,12.53-1.87,21.4
+
+			c0,0.03,0,0.06,0,0.09c-0.1,2.29-0.99,4.46-2.48,6.2c-2.03,2.38-4.97,7.27-5.48,16.01C113,59.78,118.61,96.93,118.61,96.93z"/>
+
+		<g>
+
+			<path d="M170.75,96.93c1.61-9.87-0.37-19.75-1.28-29.52c-0.19-6.05,1.15-12.01,2.86-17.79c0,0,0.95,0.32,0.95,0.32
+
+				c-1.79,5.62-3.24,11.52-3.18,17.45C170.8,77.14,172.57,87.12,170.75,96.93L170.75,96.93z"/>
+
+		</g>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M142.48,33.04c0,0,1.57,8.48,5.61,15.46c1.57,5.8,5.22,12.73,2.09,24.86c-3.13-6.92-3.65-15.52-4.7-20.16
+
+			C144.43,48.57,142.32,36.01,142.48,33.04z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M158.65,85.48c0.71,3.84,0.96,8.02,1.03,11.45h6.61c0.08-3.59-0.35-8.04-2.42-11.19
+
+			c-4.04-6.13-7.87-20.48-7.87-20.48C155.17,71.39,157.09,77,158.65,85.48z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M169.76,36.83c0,0-2.33,8.41-3.46,18.78c-0.15,9.59,0,13.7,0,13.7s-3.89-8.02-3.29-16.43
+
+			S169.76,36.83,169.76,36.83z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M132.7,30.47c0,0,1.76,11.92-3.52,19.31c-5.28,7.39-4.54,20.24-3.13,30.67c0,0-0.2-15.65,4.7-28.17
+
+			C135.63,39.76,135.63,35.66,132.7,30.47z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M170.75,96.93h13.5c3.93-10.36,4.21-22.23,3.36-27.36c-3.58,8.28-12.51,14.07-16.21,16.19
+
+			C171.52,89.6,171.39,93.43,170.75,96.93z"/>
+
+		<path class="st66_MALE_CUSTOM_CLOTH_205" d="M169.87,68.72c0.14,1.44,0.32,2.99,0.5,4.63c0.06-0.42,1.89-13.03,4.06-19.31c2.22-6.39,2.22-6.39,2.22-6.39
+
+			s-2.94,3.25-5.69,9.04C170.17,60.38,169.49,64.93,169.87,68.72z"/>
+
+	</g>
+
+</g>
+
+<g id="Layer_2">
+
+</g>
+
+</svg>
+

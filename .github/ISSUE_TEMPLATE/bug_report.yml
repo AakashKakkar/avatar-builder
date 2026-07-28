@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible builder, renderer, or export problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a problem.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: payload
+    attributes:
+      label: Avatar JSON or reproduction
+      description: Paste the copied avatar JSON or a minimal API request.
+      render: json
+  - type: input
+    id: environment
+    attributes:
+      label: Browser or Python version
+      placeholder: Chrome 140 / Python 3.12
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched for an existing issue.
+          required: true
+        - label: I removed private information from the report.
+          required: true

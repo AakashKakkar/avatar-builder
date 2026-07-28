@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 264 280" style="enable-background:new 0 0 264 280;" xml:space="preserve">
+
+<g transform="translate(-49,-72)">
+
+	<g>
+
+		<path style="opacity:0.2;" d="M68.49,137.4c0,0,1.54-2.72,2.96-0.93c0,0-0.46-1.72-2.06-0.94    C69.38,135.53,68.61,135.84,68.49,137.4z"/>
+
+		<radialGradient id="SVGID_1_" cx="76.234" cy="162.0669" r="31.5524" gradientUnits="userSpaceOnUse">
+
+			<stop offset="0" style="stop-color:#D6B161"/>
+
+			<stop offset="0.2618" style="stop-color:#F1E39F"/>
+
+			<stop offset="0.7281" style="stop-color:#EEDF9A"/>
+
+			<stop offset="0.7936" style="stop-color:#E4D086"/>
+
+			<stop offset="0.9272" style="stop-color:#C9A852"/>
+
+			<stop offset="1" style="stop-color:#B99033"/>
+
+		</radialGradient>
+
+		<path style="fill:url(#SVGID_1_);stroke:#E8D4B4;stroke-width:0.1;stroke-miterlimit:10;" d="M69.93,143.39    c0,0-1.83-4.57-1.37-6.55s2.59-1.96,3.05,0l1.11,12.21c0.06,0.67,0.69,1.14,1.34,0.99c2.4-0.54,7.62-2.45,9.59-8.94    c0,0,4.11-10.97-6.86-15.39c0,0-7.32-3.2-13.41,1.07c0,0-11.65,7.23-2.17,19.36c0.28,0.36,0.78,0.52,1.22,0.38l7.65-2.36    L69.93,143.39z"/>
+
+	</g>
+
+	<g>
+
+		<path style="opacity:0.2;" d="M195.58,137.3c0,0-1.54-2.72-2.96-0.93c0,0,0.46-1.72,2.06-0.94    C194.69,135.44,195.46,135.74,195.58,137.3z"/>
+
+		
+
+			<radialGradient id="SVGID_2_" cx="194.3974" cy="161.9701" r="31.5524" gradientTransform="matrix(-1 0 0 1 382.2387 0)" gradientUnits="userSpaceOnUse">
+
+			<stop offset="0" style="stop-color:#D6B161"/>
+
+			<stop offset="0.2618" style="stop-color:#F1E39F"/>
+
+			<stop offset="0.7281" style="stop-color:#EEDF9A"/>
+
+			<stop offset="0.7936" style="stop-color:#E4D086"/>
+
+			<stop offset="0.9272" style="stop-color:#C9A852"/>
+
+			<stop offset="1" style="stop-color:#B99033"/>
+
+		</radialGradient>
+
+		<path style="fill:url(#SVGID_2_);stroke:#E8D4B4;stroke-width:0.1;stroke-miterlimit:10;" d="M194.14,143.29    c0,0,1.83-4.57,1.37-6.55c-0.46-1.98-2.59-1.96-3.05,0l-1.11,12.21c-0.06,0.67-0.69,1.14-1.34,0.99c-2.4-0.54-7.62-2.45-9.59-8.94    c0,0-4.11-10.97,6.86-15.39c0,0,7.32-3.2,13.41,1.07c0,0,11.65,7.23,2.17,19.36c-0.28,0.36-0.78,0.52-1.22,0.38l-7.65-2.36    L194.14,143.29z"/>
+
+	</g>
+
+</g>
+
+</svg>

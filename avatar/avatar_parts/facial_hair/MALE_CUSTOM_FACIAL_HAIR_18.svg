@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 123.22 4.13" style="enable-background:new 0 0 123.22 4.13;" xml:space="preserve">
+
+<g transform="translate(21.400448999999995,56.0)">
+
+	<radialGradient id="SVGID_1_" cx="121.1517" cy="2.0657" r="2.0657" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#FFFBCC"/>
+
+		<stop offset="0.1146" style="stop-color:#FBF2BB"/>
+
+		<stop offset="0.3413" style="stop-color:#F0D98E"/>
+
+		<stop offset="0.3708" style="stop-color:#EED688"/>
+
+		<stop offset="0.6854" style="stop-color:#EBBB10"/>
+
+		<stop offset="1" style="stop-color:#C3922E"/>
+
+	</radialGradient>
+
+	<circle style="fill:url(#SVGID_1_);" cx="121.15" cy="2.07" r="2.07"/>
+
+	
+
+		<radialGradient id="SVGID_00000059278972309132650900000009336518490117935540_" cx="-110.0657" cy="2.0657" r="2.0657" gradientTransform="matrix(-1 0 0 1 -108 0)" gradientUnits="userSpaceOnUse">
+
+		<stop offset="0" style="stop-color:#FFFBCC"/>
+
+		<stop offset="0.1146" style="stop-color:#FBF2BB"/>
+
+		<stop offset="0.3413" style="stop-color:#F0D98E"/>
+
+		<stop offset="0.3708" style="stop-color:#EED688"/>
+
+		<stop offset="0.6854" style="stop-color:#EBBB10"/>
+
+		<stop offset="1" style="stop-color:#C3922E"/>
+
+	</radialGradient>
+
+	<circle style="fill:url(#SVGID_00000059278972309132650900000009336518490117935540_);" cx="2.07" cy="2.07" r="2.07"/>
+
+</g>
+
+</svg>
