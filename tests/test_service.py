@@ -1,6 +1,10 @@
 import unittest
 
-from avatar_app.catalog import available_options, catalog_response
+from avatar_app.catalog import (
+    available_options,
+    catalog_response,
+    component_combination_count,
+)
 from avatar_app.service import render_avatar
 
 
@@ -18,6 +22,12 @@ class AvatarServiceTests(unittest.TestCase):
             "MALE_CUSTOM_CLOTH_384",
             available_options()["clothing"],
         )
+
+    def test_component_combination_count_matches_catalog(self):
+        count = component_combination_count()
+
+        self.assertEqual(count, 16_836_157_433_647_822_233_600)
+        self.assertEqual(catalog_response()["component_combinations"], str(count))
 
     def test_unknown_part_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Unknown mouth part"):

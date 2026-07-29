@@ -17,6 +17,25 @@ let currentSvg = "";
 let renderTimer;
 let renderSequence = 0;
 
+function compactCount(value) {
+  const count = BigInt(value);
+  const scales = [
+    [10n ** 27n, "octillion"],
+    [10n ** 24n, "septillion"],
+    [10n ** 21n, "sextillion"],
+    [10n ** 18n, "quintillion"],
+    [10n ** 15n, "quadrillion"],
+    [10n ** 12n, "trillion"],
+  ];
+  const match = scales.find(([scale]) => count >= scale);
+  if (!match) return count.toLocaleString();
+
+  const [scale, label] = match;
+  const tenths = (count * 10n) / scale;
+  const fraction = tenths % 10n;
+  return `${tenths / 10n}${fraction ? `.${fraction}` : ""} ${label}+`;
+}
+
 function setExportsEnabled(enabled) {
   svgButton.disabled = !enabled;
   pngButton.disabled = !enabled;
@@ -81,6 +100,8 @@ async function start() {
     document.querySelector("#part-count").textContent = Object.values(catalog.counts)
       .reduce((total, count) => total + count, 0)
       .toLocaleString();
+    document.querySelector("#combination-count").textContent =
+      compactCount(catalog.component_combinations);
     await updateAvatar();
   } catch (error) {
     preview.error(error.message);
