@@ -9,3 +9,4 @@ htmlcov/
 .vercel/
 avatar.svg
 avatar.png
+.env*

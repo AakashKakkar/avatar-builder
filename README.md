@@ -12,7 +12,7 @@ An open, extensible avatar builder that composes SVG parts into complete avatars
 
 ## Live demo
 
-The production URL is added here after the first deployment.
+[Open the production avatar builder](https://avatar-builder-rust.vercel.app).
 
 ## Quick start
 
@@ -54,7 +54,7 @@ See [Architecture](docs/ARCHITECTURE.md) for the full request and rendering flow
 ### Get the catalog
 
 ```bash
-curl https://YOUR_DEPLOYMENT/api/avatar
+curl https://avatar-builder-rust.vercel.app/api/avatar
 ```
 
 The response contains `options`, `defaults`, `counts`, and a catalog schema `version`.
@@ -62,7 +62,7 @@ The response contains `options`, `defaults`, `counts`, and a catalog schema `ver
 ### Render an SVG
 
 ```bash
-curl https://YOUR_DEPLOYMENT/api/avatar \
+curl https://avatar-builder-rust.vercel.app/api/avatar \
   -X POST \
   -H 'Content-Type: application/json' \
   --data '{
