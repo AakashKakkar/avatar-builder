@@ -60,24 +60,19 @@ footer {
 }
 
 .brand {
-  display: inline-flex;
-  gap: 10px;
-  align-items: center;
-  color: inherit;
-  font-weight: 800;
-  text-decoration: none;
+  display: block;
 }
 
-.brand-mark {
-  display: grid;
-  width: 34px;
-  height: 34px;
-  place-items: center;
-  border-radius: 50%;
-  color: white;
-  background: var(--ink);
-  font-family: Georgia, serif;
-  font-style: italic;
+.brand-logo {
+  display: block;
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  transition: transform 160ms ease;
+}
+
+.brand:hover .brand-logo {
+  transform: scale(1.04);
 }
 
 nav {
@@ -500,6 +495,11 @@ footer {
 
   .site-header {
     min-height: 68px;
+  }
+
+  .brand-logo {
+    width: 46px;
+    height: 46px;
   }
 
   nav {
