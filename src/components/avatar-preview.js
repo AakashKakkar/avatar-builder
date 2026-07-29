@@ -21,6 +21,9 @@ export class AvatarPreview {
     this.container.classList.remove("is-loading");
     this.stateElement.classList.add("is-error");
     this.stateElement.textContent = "Error";
-    this.container.innerHTML = `<div class="preview-placeholder">${message}</div>`;
+    const placeholder = document.createElement("div");
+    placeholder.className = "preview-placeholder";
+    placeholder.textContent = message;
+    this.container.replaceChildren(placeholder);
   }
 }

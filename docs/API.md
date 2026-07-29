@@ -20,9 +20,15 @@ Returns the current catalog:
     "style": 12,
     "hair": 500
   },
+  "component_combinations": "16836157433647822233600",
   "version": 1
 }
 ```
+
+`component_combinations` is a decimal string because its exact value is larger
+than JavaScript's safe integer range. It counts component choices, including
+optional “none” slots and the mutually exclusive hair/hat slot, but excludes
+skin color.
 
 The catalog response may be cached. Clients should not hardcode part IDs that are not present in `options`.
 

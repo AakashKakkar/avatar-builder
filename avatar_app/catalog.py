@@ -1,6 +1,7 @@
 """Discover renderable avatar parts from the bundled enum and SVG catalog."""
 
 from functools import lru_cache
+from math import prod
 from pathlib import Path
 
 from avatar import (
@@ -69,11 +70,37 @@ def available_options():
     return result
 
 
+def component_combination_count(options=None):
+    """Count distinct component combinations, excluding skin color.
+
+    Hair and hats share one mutually exclusive top slot. The empty face-style
+    value renders as the already available transparent style, so it is not
+    counted twice.
+    """
+    options = options or available_options()
+    style_choices = len(options["style"]) - 1
+    top_choices = len(options["hair"]) + len(options["hat"]) - 1
+    optional_fields = (
+        "clothing",
+        "facial_hair",
+        "eyes",
+        "eyebrows",
+        "mouth",
+        "nose",
+        "accessory",
+        "necklace",
+    )
+    return style_choices * top_choices * prod(
+        len(options[field]) for field in optional_fields
+    )
+
+
 def catalog_response():
     options = available_options()
     return {
         "options": options,
         "defaults": DEFAULT_AVATAR,
         "counts": {field: len(values) - 1 for field, values in options.items()},
+        "component_combinations": str(component_combination_count(options)),
         "version": 1,
     }

@@ -7,6 +7,7 @@ An open, extensible avatar builder that composes SVG parts into complete avatars
 - SVG and 1024px PNG export;
 - a public JSON-to-SVG API;
 - thousands of bundled hair, face, clothing, and accessory parts;
+- more than 16.8 sextillion component combinations before skin color;
 - validation that hides enum entries whose SVG assets are missing;
 - tests, CI, contributor guidance, and Vercel deployment configuration.
 
